@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>365 Din Saving 2027</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#062a20">
+<style>
+:root{--bg:#062a20;--em:#0a3a2c;--em2:#0f4f3b;--em3:#14634a;--gold:#f4c04e;--gold2:#d99a1f;--cream:#fff6df;--ink:#3a2a00;--dim:rgba(255,246,223,.78);--line:rgba(255,246,223,.10);--tx:#fff6df;--pn1:rgba(20,99,74,.55);--pn2:rgba(10,58,44,.85);--mon1:rgba(15,79,59,.9);--mon2:rgba(10,58,44,.95);--r0:rgba(255,246,223,.05);--r1:rgba(20,99,74,.45);--row1:rgba(20,99,74,.5);--row2:rgba(255,246,223,.07);--hl:#f4c04e;--bg0:#0f4f3b;--missbg:rgba(255,246,223,.14);--track:rgba(255,246,223,.12);--inp:#0a3a2c}
+html.light{--bg:#efe2bd;--dim:rgba(10,58,44,.66);--line:rgba(10,58,44,.15);--tx:#0a3a2c;--pn1:#fffaf0;--pn2:#f8efd6;--mon1:#fffaf0;--mon2:#f6ecd0;--r0:rgba(10,58,44,.06);--r1:rgba(244,192,78,.2);--row1:rgba(244,192,78,.18);--row2:rgba(10,58,44,.05);--hl:#8a5d00;--bg0:#fff8e6;--missbg:rgba(244,192,78,.28);--track:rgba(10,58,44,.12);--inp:#fff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg)}
+body{margin:0;color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:520px;margin:auto;padding:calc(12px + env(safe-area-inset-top,0px)) 12px calc(24px + env(safe-area-inset-bottom,0px));background:radial-gradient(120% 60% at 50% 0%,var(--bg0) 0%,var(--bg) 70%) fixed;min-height:100vh}
+button{font:inherit;border:0;cursor:pointer;touch-action:manipulation}
+.hero{position:relative;overflow:hidden;border-radius:24px;padding:18px 16px 14px;background:linear-gradient(135deg,var(--em3),var(--em) 70%);border:1px solid rgba(244,192,78,.35);box-shadow:0 10px 26px rgba(0,0,0,.35);display:flex;align-items:center;gap:8px}
+.hero h1{margin:0;font-size:22px;line-height:1.2;color:var(--gold)}
+.hero p{margin:6px 0 0;font-size:13px;color:rgba(255,246,223,.7)}
+.hero svg.pig{width:120px;flex:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}
+.fall{animation:fall 2.4s ease-in infinite}
+@keyframes fall{0%{transform:translateY(-14px);opacity:0}25%{opacity:1}70%{transform:translateY(22px);opacity:1}100%{transform:translateY(26px);opacity:0}}
+.bob{animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-3px)}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.st{border-radius:18px;padding:10px 6px;text-align:center;border:1px solid var(--line)}
+.st:nth-child(1){background:linear-gradient(160deg,var(--gold),var(--gold2));color:var(--ink)}
+.st:nth-child(2){background:linear-gradient(160deg,var(--em3),var(--em2))}
+.st:nth-child(3){background:linear-gradient(160deg,var(--cream),#efdfb8);color:var(--em)}
+.st svg{width:26px;height:26px}
+.st b{display:block;font-size:17px;margin-top:2px}
+.st span{font-size:11px;opacity:.8}
+.bar{height:10px;border-radius:9px;background:var(--track);overflow:hidden;margin:0 2px 12px}
+.bar i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,var(--gold2),var(--gold),var(--cream));transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.panel{background:linear-gradient(160deg,var(--pn1),var(--pn2));border:1px solid var(--line);border-radius:22px;padding:14px;margin-bottom:12px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.dayinfo{text-align:center;font-size:13px;color:var(--dim);margin-bottom:10px}
+.scene{perspective:900px;height:150px;margin-bottom:12px;position:relative}
+.card3d{position:relative;height:100%;transition:transform .85s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d;cursor:pointer}
+.card3d.flipped{transform:rotateY(180deg)}
+.card3d.shake{animation:shake .55s ease-in-out}
+@keyframes shake{20%{transform:rotate(-4deg) scale(1.03)}40%{transform:rotate(4deg) scale(1.03)}60%{transform:rotate(-3deg)}80%{transform:rotate(3deg)}}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.front{background:linear-gradient(145deg,var(--em2),var(--em));border:2px solid var(--gold)}
+.front svg{width:62px;height:62px}
+.front small{color:var(--gold);font-size:13px;font-weight:600}
+.back{transform:rotateY(180deg);background:linear-gradient(145deg,var(--gold),var(--gold2));color:var(--ink)}
+.back small{font-weight:700;letter-spacing:.5px;opacity:.75}
+#res{font-size:50px;font-weight:900;line-height:1}
+#flip{width:100%;padding:15px;font-size:17px;font-weight:800;border-radius:16px;background:linear-gradient(180deg,var(--gold),var(--gold2));color:var(--ink);box-shadow:0 5px 0 #9b6e0f,0 10px 16px rgba(0,0,0,.3);transition:transform .12s,box-shadow .12s,opacity .2s}
+#flip:active:not(:disabled){transform:translateY(4px);box-shadow:0 1px 0 #9b6e0f}
+#flip:disabled{opacity:.5;box-shadow:none;cursor:default;background:var(--em3);color:var(--cream)}
+#msg{text-align:center;font-size:13px;color:var(--hl);margin-top:10px;min-height:16px}
+.btn2{background:rgba(244,192,78,.14);color:var(--hl);border:1px solid rgba(244,192,78,.4);border-radius:12px;padding:8px 12px;font-size:13px;font-weight:600}
+.btn2:active{transform:scale(.96)}
+.sm{font-size:12px;color:var(--dim)}
+.coin{position:absolute;top:-10px;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c4,var(--gold) 55%,var(--gold2));border:1px solid var(--gold2);animation:drop 1.4s ease-in forwards;pointer-events:none;z-index:5}
+@keyframes drop{to{transform:translateY(190px) rotate(300deg);opacity:0}}
+.mon{border-radius:20px;margin-bottom:12px;padding:12px;border:1px solid var(--line);position:relative;overflow:hidden;background:linear-gradient(160deg,var(--mon1),var(--mon2))}
+.mon::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px}
+.mon.m0::before{background:var(--gold)}.mon.m1::before{background:var(--cream)}.mon.m2::before{background:var(--em3)}
+.mh{display:flex;justify-content:space-between;align-items:center;margin:0 0 8px 6px}
+.mh h3{margin:0;font-size:15px;color:var(--hl)}
+.mh span{font-size:12px;font-weight:700;padding:3px 9px;border-radius:20px;background:rgba(244,192,78,.16);color:var(--hl)}
+.g{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.h{font-size:10px;text-align:center;color:var(--dim);font-weight:700}
+.h:first-child{color:var(--hl)}
+.c{aspect-ratio:1;border-radius:10px;font-size:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15;transition:transform .15s;border:1px solid transparent}
+.c b{font-size:12px}
+.c.r0{background:var(--r0)}
+.c.r1{background:var(--r1)}
+.c.sun b{color:var(--hl)}
+.c.off{background:none}
+.c.done{background:linear-gradient(145deg,var(--gold),var(--gold2));color:var(--ink);font-weight:800;box-shadow:0 2px 5px rgba(0,0,0,.3)}
+.c.done b,.c.done.sun b{color:var(--ink)}
+.c.miss{background:var(--missbg);border:1px dashed var(--gold);cursor:pointer;color:var(--tx)}
+.c.miss:active{transform:scale(.9)}
+.c.today{border:2px solid var(--gold);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 4px rgba(244,192,78,.3)}}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#flip{font-size:16px}
+#add{width:100%;padding:15px;font-size:16px;font-weight:800;border-radius:16px;background:linear-gradient(180deg,var(--cream),#efdfb8);color:var(--em);box-shadow:0 5px 0 #b3a272,0 10px 16px rgba(0,0,0,.3);transition:transform .12s,box-shadow .12s,opacity .2s}
+#add:active:not(:disabled){transform:translateY(4px);box-shadow:0 1px 0 #b3a272}
+#add:disabled{opacity:.45;box-shadow:none;cursor:default;background:var(--em3);color:var(--cream)}
+#add:not(:disabled){animation:glow 1.6s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 5px 0 #b3a272,0 0 0 5px rgba(255,246,223,.28)}}
+.nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.ttl{text-align:center;font-size:20px;font-weight:800;color:var(--hl)}
+.ttl small{display:block;font-size:11px;color:var(--dim);font-weight:600}
+.arr{width:46px;height:46px;border-radius:50%;background:linear-gradient(145deg,var(--gold),var(--gold2));color:var(--ink);font-size:28px;font-weight:800;line-height:1;box-shadow:0 3px 0 #9b6e0f;transition:transform .12s,opacity .2s}
+.arr:active:not(:disabled){transform:translateY(3px);box-shadow:none}
+.arr:disabled{opacity:.28;cursor:default}
+.dots{display:flex;justify-content:center;gap:6px;margin-bottom:10px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--track);transition:all .25s;cursor:pointer}
+.dots i.on{width:22px;border-radius:6px;background:var(--gold)}
+.book{perspective:1100px;overflow:hidden}
+.book .mon{margin:0}
+.page.fr{animation:pgR .5s cubic-bezier(.2,.8,.2,1)}
+.page.fl{animation:pgL .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes pgR{from{transform:rotateY(-70deg) translateX(40px);opacity:0}to{transform:none;opacity:1}}
+@keyframes pgL{from{transform:rotateY(70deg) translateX(-40px);opacity:0}to{transform:none;opacity:1}}
+.c.pend{background:rgba(244,192,78,.2);border:2px dashed var(--gold);cursor:pointer}
+.c.tap:active{transform:scale(.9)}
+.c.sel{box-shadow:0 0 0 3px var(--cream)}
+.hl{color:var(--hl)}
+.tbtn{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;background:rgba(255,246,223,.15);color:#fff6df;font-size:16px;z-index:3}
+.phead{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px}
+.badge{background:var(--gold);color:var(--ink);font-weight:800;border-radius:20px;padding:2px 10px;font-size:12px}
+.plist{max-height:250px;overflow-y:auto;margin-top:10px;border-radius:14px}
+.prow{display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:13px}
+.prow:nth-child(odd){background:var(--row1)}.prow:nth-child(even){background:var(--row2)}
+.prow>div{flex:1}
+.tag{font-size:11px;padding:2px 8px;border-radius:20px;background:var(--line);white-space:nowrap}
+.dream{display:flex;gap:12px;align-items:center}
+.dimg{width:92px;height:92px;border-radius:16px;object-fit:cover;flex:none;border:2px solid var(--gold);background:var(--em2)}
+.fld{width:100%;font:inherit;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--inp);color:var(--tx);margin-bottom:8px}
+.seg{display:flex;gap:4px}.seg button{padding:7px 10px;border-radius:10px;background:var(--line);color:var(--tx);font-weight:700;font-size:13px}.seg button.on{background:var(--gold);color:var(--ink)}
+.srow{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:14px}
+.c.paus{background:var(--r1);border:1px dashed var(--dim);cursor:pointer;color:var(--tx)}
+.tools{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px}
+.wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px;border-radius:14px;overflow:hidden}
+th{background:var(--gold);color:var(--ink);padding:8px 6px;text-align:left;font-weight:800}
+td{padding:9px 6px}
+tbody tr:nth-child(odd){background:var(--row1)}
+tbody tr:nth-child(even){background:var(--row2)}
+th:last-child,td:last-child{text-align:right}
+.pill{display:inline-block;background:var(--gold);color:var(--ink);font-weight:800;border-radius:20px;padding:2px 10px}
+.dn{color:var(--hl);font-weight:700}
+.foot{text-align:center;padding:14px;border-radius:20px;background:linear-gradient(135deg,var(--cream),#efdfb8);color:var(--em);font-size:14px;font-weight:700;margin-bottom:12px}
+.foot svg{width:54px;display:block;margin:0 auto 4px}
+input[type=date]{font:inherit;padding:7px;border-radius:10px;border:1px solid var(--line);background:var(--inp);color:var(--tx)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.hero h1,.hero p{white-space:pre-line}
+.fd{display:inline-flex;gap:1px;vertical-align:bottom;perspective:240px}
+.fc{display:inline-block;white-space:pre;min-width:.6em;text-align:center;border-radius:5px;padding:0 2px;background:rgba(0,0,0,.14);position:relative}
+.fc{background:linear-gradient(rgba(0,0,0,.09) 50%,rgba(0,0,0,.17) 50%)!important}.fc::after{display:none}
+.fc.fl{animation:fcf .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes fcf{0%{transform:rotateX(-90deg);opacity:.2}65%{transform:rotateX(14deg);opacity:1}100%{transform:none}}
+.fe{display:inline-block}
+.fe.fl{animation:fef .55s cubic-bezier(.2,.8,.2,1) both}
+@keyframes fef{0%{transform:perspective(400px) rotateX(-80deg);opacity:0}100%{transform:none;opacity:1}}
+.hero,.stats,.bar,.panel,.foot{animation:pin .8s cubic-bezier(.2,.8,.2,1) both;transform-origin:50% 0}
+@keyframes pin{from{transform:perspective(700px) rotateX(-55deg);opacity:0}to{transform:none;opacity:1}}
+tbody tr,.prow{animation:rowin .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rowin{from{transform:perspective(500px) rotateX(-70deg);opacity:0}to{transform:none;opacity:1}}
+.dayinfo{display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap;font-weight:700}
+.dayinfo #dayNo{font-size:20px;color:var(--hl)}
+.c{aspect-ratio:auto;min-height:54px;padding:2px 1px;justify-content:flex-start;position:relative;overflow:hidden}
+.c b{font-size:12px;margin-top:2px}
+.c .am{font-size:9px;font-weight:800}
+.c .hn{font-size:6.5px;line-height:1.05;max-height:15px;overflow:hidden;text-align:center;margin-top:auto;padding:0 1px;font-weight:700;word-break:break-word;color:var(--hc,inherit)}
+.c.hd{box-shadow:inset 0 3px 0 var(--hc)}
+.c.done{background:linear-gradient(145deg,#fff6df,#efdfb8);color:var(--ink)}
+.c.done::after{content:"";position:absolute;left:10px;right:10px;top:2px;height:18px;pointer-events:none;background:linear-gradient(to top right,transparent calc(50% - 1.3px),#e53935 calc(50% - 1.3px),#e53935 calc(50% + 1.3px),transparent calc(50% + 1.3px)),linear-gradient(to bottom right,transparent calc(50% - 1.3px),#e53935 calc(50% - 1.3px),#e53935 calc(50% + 1.3px),transparent calc(50% + 1.3px))}
+.c.done.cflip::after{animation:xin .5s .35s both}
+@keyframes xin{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
+.c.cflip{animation:cflip .7s cubic-bezier(.2,.8,.2,1)}
+@keyframes cflip{0%,100%{transform:perspective(300px) rotateY(0)}50%{transform:perspective(300px) rotateY(90deg)}}
+.lg{display:flex;flex-wrap:wrap;gap:4px 10px;margin-bottom:8px}
+.lg span{font-size:10px;display:flex;align-items:center;gap:4px;color:var(--dim)}
+.lg i{width:9px;height:9px;border-radius:3px}
+.hl2{margin-top:10px}
+.hrow{display:flex;gap:8px;padding:3px 6px;border-left:3px solid var(--hc);margin-bottom:3px;background:var(--r0);border-radius:4px;font-size:11px}
+.hrow b{min-width:20px;color:var(--hc)}.sy{color:var(--hc);font-style:normal}
+.tab{display:none}.tab.on{display:block}
+body{padding-bottom:calc(86px + env(safe-area-inset-bottom,0px))}
+:root{--tabbg:#0a3a2c}html.light{--tabbg:#fffaf0}
+.tabbar{position:fixed;left:0;right:0;bottom:0;max-width:520px;margin:auto;display:flex;gap:4px;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));background:var(--tabbg);border-top:1px solid rgba(244,192,78,.4);z-index:20;box-shadow:0 -6px 18px rgba(0,0,0,.3);border-radius:18px 18px 0 0}
+.tabbar button{flex:1;background:none;color:var(--dim);display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;border-radius:14px;position:relative;transition:background .25s,color .25s}
+.tabbar button span{font-size:20px;line-height:1.1;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.tabbar button small{font-size:10px;font-weight:700}
+.tabbar button.on{background:rgba(244,192,78,.2);color:var(--hl)}
+.tabbar button.on span{transform:rotateY(360deg) scale(1.15)}
+.tabbar em{position:absolute;top:0;right:14%;background:#e53935;color:#fff;font-style:normal;font-size:10px;font-weight:800;border-radius:10px;padding:0 5px;min-width:16px;text-align:center}
+.holbtn{width:100%;display:flex;justify-content:space-between;align-items:center;padding:9px 12px;border-radius:12px;background:var(--r0);color:var(--hl);font-weight:700;font-size:12px;border:1px solid var(--line)}
+.arrow{display:inline-block;font-size:15px;transition:transform .3s}.arrow.up{transform:rotate(180deg)}
+.hlist{display:none;margin-top:6px}.hlist.open{display:block;animation:fef .4s both}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.modal.on{display:flex}
+.mbox{background:var(--tabbg);border:1px solid var(--gold);border-radius:20px;padding:18px;max-width:340px;width:100%;text-align:center;color:var(--tx);animation:fef .35s both;font-size:15px;line-height:1.4}
+.mbtns{display:flex;gap:10px;margin-top:14px;justify-content:center}
+.mgo{background:linear-gradient(180deg,var(--gold),var(--gold2));color:var(--ink);font-weight:800;padding:9px 20px;border-radius:12px}
+.step{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:13px}
+.step>span:nth-child(2){flex:1}.ico{font-size:18px}
+.lnk{display:inline-block;text-decoration:none}
+#mtxt,#bkinfo,#pendInfo{white-space:pre-line}
+.btn2{min-height:44px}
+.seg button{min-height:44px;min-width:44px}
+.tabbar button{min-height:56px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ub{min-height:36px;padding:2px 10px}
+html.calm *,html.calm *::before,html.calm *::after{animation:none!important;transition:none!important}
+.c{min-height:58px}
+.c .hn{font-size:7.5px;line-height:1.1;max-height:26px;word-break:normal;overflow-wrap:break-word}
+.modal{z-index:90}
+.lockscr{position:fixed;inset:0;z-index:80;background:linear-gradient(160deg,#14634a,#062a20);display:flex;align-items:center;justify-content:center;padding:20px;color:#fff6df}
+.lbox{width:100%;max-width:340px;text-align:center}
+.lcoin{font-size:46px}
+.ltitle{font-size:18px;font-weight:800;color:#f4c04e;margin:8px 0 16px}
+.ldots{display:flex;gap:16px;justify-content:center;margin-bottom:10px}
+.ldots i{width:16px;height:16px;border-radius:50%;border:2px solid #f4c04e;transition:background .15s}
+.ldots i.on{background:#f4c04e}
+.ldots.shake{animation:lshake .45s}
+@keyframes lshake{20%{transform:translateX(-10px)}40%{transform:translateX(10px)}60%{transform:translateX(-6px)}80%{transform:translateX(6px)}}
+.lmsg{min-height:22px;font-size:13px;color:#ffb4a8;margin-bottom:8px}
+.lpad{display:grid;grid-template-columns:repeat(3,72px);justify-content:center;gap:12px;margin:8px auto 16px}
+.lpad button{width:72px;height:72px;border-radius:50%;background:rgba(255,246,223,.12);color:#fff6df;font-size:24px;font-weight:700;border:1px solid rgba(244,192,78,.35)}
+.lpad button:active{background:rgba(244,192,78,.35)}
+.lockscr .btn2{color:#f4c04e}
+
+/* Saving365 profile onboarding */
+.profile-gate{position:fixed;inset:0;z-index:9999;background:rgba(2,18,13,.96);display:none;align-items:center;justify-content:center;padding:16px;overflow:auto}
+.profile-card{width:100%;max-width:480px;max-height:94vh;overflow:auto;background:linear-gradient(160deg,#124b38,#08291f);border:1px solid rgba(244,192,78,.45);border-radius:24px;padding:20px;color:#fff6df;box-shadow:0 20px 60px #0009}
+.profile-card h2{margin:0 0 6px;color:#f4c04e}.profile-card p{color:#d7e8dc;font-size:13px;margin:0 0 16px}.profile-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.profile-field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px}.profile-field.full{grid-column:1/-1}.profile-field label{font-size:12px;color:#f4d98f}.profile-field input,.profile-field select{width:100%;min-width:0;padding:12px;border-radius:12px;border:1px solid #ffffff30;background:#073326;color:#fff6df;font:inherit;outline:none}.profile-field input[type=file]{padding:8px}.profile-field input::placeholder{color:#a9c1b4}.profile-actions{display:flex;gap:9px;margin-top:8px}.profile-actions button{flex:1;padding:13px;border-radius:13px;background:#f4c04e;color:#172a20;font-weight:800}.profile-actions .secondary{background:#ffffff18;color:#fff6df;border:1px solid #ffffff30}.profile-avatar{width:76px;height:76px;border-radius:50%;object-fit:cover;background:#ffffff18;border:2px solid #f4c04e;display:block;margin:0 auto 10px}.profile-summary{display:flex;align-items:center;gap:12px}.profile-summary img{width:54px;height:54px;border-radius:50%;object-fit:cover;background:#ffffff18}.profile-summary .muted{font-size:12px;color:var(--dim)}
+
+</style>
+</head>
+<body>
+
+<div class="profile-gate" id="profileGate" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+ <form class="profile-card" id="profileForm">
+  <img class="profile-avatar" id="profilePreview" alt="Profile photo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='100%25' height='100%25' fill='%23245b46'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-size='38' fill='%23f4c04e'%3E%E2%97%8F%3C/text%3E%3C/svg%3E">
+  <h2 id="profileTitle">Create your Saving365 profile</h2>
+  <p id="profileIntro">Complete your profile to continue. Your existing savings records will remain safe.</p>
+  <div class="profile-grid">
+   <div class="profile-field full"><label for="pfFull">Full Name *</label><input id="pfFull" autocomplete="name" maxlength="70" required placeholder="Enter your full name"></div>
+   <div class="profile-field full"><label for="pfNick">Nickname *</label><input id="pfNick" maxlength="30" required placeholder="What should we call you?"></div>
+   <div class="profile-field full"><label for="pfPhone">WhatsApp Number *</label><input id="pfPhone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" required placeholder="+91 98765 43210"></div>
+   <div class="profile-field"><label for="pfDob">Date of Birth *</label><input id="pfDob" type="date" required></div>
+   <div class="profile-field"><label for="pfGender">Gender (optional)</label><select id="pfGender"><option value="">Prefer not to say</option><option>Male</option><option>Female</option><option>Non-binary</option><option>Other</option></select></div>
+   <div class="profile-field full"><label for="pfProfession">Profession *</label><select id="pfProfession" required><option value="">Select profession</option><option>Student</option><option>Government Employee</option><option>Private Employee</option><option>Business Owner</option><option>Self Employed</option><option>Freelancer</option><option>Farmer</option><option>Homemaker</option><option>Unemployed</option><option>Other</option></select></div>
+   <div class="profile-field full"><label for="pfPhoto">Profile Photo (optional)</label><input id="pfPhoto" type="file" accept="image/*"><small style="color:#b8cfc1">Photo stays on this device.</small></div>
+  </div>
+  <div id="profileError" role="alert" style="color:#ffb7a8;font-size:12px;min-height:18px"></div>
+  <div class="profile-actions"><button type="submit" id="profileSave">Save Profile & Continue</button><button type="button" class="secondary" id="profileCancel" style="display:none">Cancel</button></div>
+  <small style="display:block;margin-top:12px;color:#b8cfc1;line-height:1.4">WhatsApp number is saved for your account details. Real WhatsApp OTP verification is not enabled in this build.</small>
+ </form>
+</div>
+
+<section role="tabpanel" class="tab on" id="tab-home">
+
+<div class="hero">
+  <button class="tbtn" id="tt" aria-label="Theme">🌙</button>
+  <div style="flex:1">
+    <h1 data-i="title"></h1>
+    <p data-i="tag"></p>
+  </div>
+  <svg class="pig bob" viewBox="0 0 120 100" aria-hidden="true">
+    <circle class="fall" cx="58" cy="10" r="9" fill="#fff6df" stroke="#d99a1f" stroke-width="2"/>
+    <text class="fall" x="58" y="14" font-size="11" font-weight="700" text-anchor="middle" fill="#8a5d00">₹</text>
+    <rect x="30" y="76" width="12" height="16" rx="4" fill="#d99a1f"/><rect x="72" y="76" width="12" height="16" rx="4" fill="#d99a1f"/>
+    <path d="M20 52q-14-4-10-16q6 2 12 10z" fill="#d99a1f"/>
+    <ellipse cx="58" cy="60" rx="42" ry="30" fill="#f4c04e"/>
+    <path d="M42 34l8-12l10 10z" fill="#d99a1f"/>
+    <ellipse cx="102" cy="62" rx="11" ry="9" fill="#d99a1f"/><circle cx="99" cy="62" r="1.8" fill="#3a2a00"/><circle cx="106" cy="62" r="1.8" fill="#3a2a00"/>
+    <circle cx="90" cy="50" r="3.2" fill="#3a2a00"/>
+    <rect x="46" y="32" width="26" height="5" rx="2.5" fill="#3a2a00"/>
+    <ellipse cx="50" cy="62" rx="14" ry="10" fill="#fff6df" opacity=".25"/>
+  </svg>
+</div>
+
+<div class="stats">
+  <div class="st"><svg viewBox="0 0 32 32"><ellipse cx="16" cy="24" rx="11" ry="5" fill="#8a5d00"/><ellipse cx="16" cy="21" rx="11" ry="5" fill="#fff6df"/><ellipse cx="16" cy="16" rx="11" ry="5" fill="#8a5d00"/><ellipse cx="16" cy="13" rx="11" ry="5" fill="#fff6df"/><ellipse cx="16" cy="9" rx="11" ry="5" fill="#3a2a00"/><ellipse cx="16" cy="7" rx="11" ry="5" fill="#f4c04e" stroke="#3a2a00"/></svg><b id="tot"></b><span data-i="tot"></span></div>
+  <div class="st"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="22" rx="4" fill="#f4c04e"/><rect x="4" y="6" width="24" height="7" rx="4" fill="#fff6df"/><rect x="9" y="3" width="3" height="6" rx="1.5" fill="#fff6df"/><rect x="20" y="3" width="3" height="6" rx="1.5" fill="#fff6df"/><path d="M10 20l4 4l8-8" stroke="#0a3a2c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b id="cnt"></b><span data-i="dn"></span></div>
+  <div class="st"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="13" fill="#0a3a2c"/><circle cx="16" cy="16" r="9" fill="#fff6df"/><circle cx="16" cy="16" r="5" fill="#d99a1f"/><circle cx="16" cy="16" r="2" fill="#0a3a2c"/></svg><b id="left"></b><span data-i="left"></span></div>
+</div>
+<div class="bar"><i id="pbar"></i></div>
+<button class="holbtn" id="tbanner" style="display:none;margin-bottom:12px"></button>
+
+<div class="panel">
+  <div class="dayinfo"><span id="dlabel"></span><span id="dayNo"></span><span id="ddate"></span></div>
+  <div style="text-align:center;margin:8px 0"><button class="btn2" id="back" style="display:none" data-i="back"></button></div>
+  <div class="scene" id="scene" role="button" tabindex="0">
+    <div class="card3d" id="card3d">
+      <div class="face front"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#f4c04e" stroke="#d99a1f" stroke-width="3"/><circle cx="32" cy="32" r="22" fill="none" stroke="#d99a1f" stroke-width="2" stroke-dasharray="3 3"/><text x="32" y="43" font-size="30" font-weight="800" text-anchor="middle" fill="#8a5d00">₹</text></svg><small id="fronttxt"></small></div>
+      <div class="face back"><small data-i="put"></small><div id="res">₹0</div></div>
+    </div>
+  </div>
+  <div class="btns"><button id="flip"></button><button id="add" disabled></button></div>
+  <div id="msg" aria-live="polite" role="status"></div>
+  <div style="text-align:center;margin-top:10px"><button class="btn2" id="undo" style="display:none"></button></div>
+</div>
+
+<div class="panel">
+  <div class="nav"><button class="arr" id="prev" aria-label="Previous">‹</button><div class="ttl"><span id="mname"></span><small id="msub"></small></div><button class="arr" id="next" aria-label="Next">›</button></div>
+  <div class="tools"><button class="btn2" id="gotoday" data-i="goto"></button></div>
+  <div class="lg" id="lg"></div>
+  <div class="dots" id="dots"></div>
+  <div class="book" id="book"></div>
+</div>
+
+<div class="foot"><svg viewBox="0 0 64 56"><rect x="4" y="12" width="56" height="40" rx="9" fill="#0a3a2c"/><rect x="4" y="12" width="56" height="12" rx="6" fill="#14634a"/><rect x="40" y="28" width="22" height="14" rx="6" fill="#f4c04e"/><circle cx="48" cy="35" r="3" fill="#0a3a2c"/><circle cx="20" cy="8" r="7" fill="#f4c04e" stroke="#d99a1f" stroke-width="2"/></svg><span data-i="foot"></span></div>
+
+</section>
+
+<section role="tabpanel" class="tab" id="tab-rec">
+<div class="panel">
+  <div class="phead"><b class="hl" role="heading" aria-level="2" data-i="rec"></b><select id="hm" class="fld" style="width:auto;margin:0;padding:6px"></select></div>
+  <div class="sm" id="hsum"></div>
+  <div class="wrap" style="margin-top:8px"><table><thead><tr><th data-i="day"></th><th data-i="dateh"></th><th>₹</th><th></th></tr></thead><tbody id="hist"></tbody></table></div>
+</div>
+
+<div class="panel">
+  <b class="hl" role="heading" aria-level="2" data-i="ex_t"></b>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn2" id="exCsv" data-i="ex_csv"></button><button class="btn2" id="exPdf" data-i="ex_pdf"></button><button class="btn2" id="exImg" data-i="ex_img"></button></div>
+</div>
+
+</section>
+
+<section role="tabpanel" class="tab" id="tab-pau">
+<div class="panel">
+  <div class="phead"><b class="hl" role="heading" aria-level="2" data-i="pau"></b><span class="badge" id="pcount">0</span></div>
+  <div class="sm" id="pstat" style="margin-bottom:8px"></div>
+  <button class="btn2" id="pause"></button>
+  <div class="plist" id="plist"></div>
+</div>
+
+</section>
+
+<section role="tabpanel" class="tab" id="tab-dream">
+<div class="panel">
+  <div class="phead"><b class="hl" role="heading" aria-level="2" data-i="dream"></b></div>
+  <div id="dreamBox"></div>
+</div>
+
+</section>
+
+<section role="tabpanel" class="tab" id="tab-set">
+<div class="panel" id="profilePanel">
+ <div class="phead"><b class="hl" role="heading" aria-level="2">👤 My Profile</b><button class="btn2" id="editProfile">Edit Profile</button></div>
+ <div class="profile-summary"><img id="profilePanelPhoto" alt="Profile photo" src=""><div><b id="profilePanelName">Profile not set</b><div class="muted" id="profilePanelMeta">Complete your personal details</div></div></div>
+ <div class="sm" id="profilePanelDetails" style="margin-top:10px"></div>
+</div>
+<div class="panel">
+  <b class="hl" role="heading" aria-level="2" data-i="remh"></b>
+  <div class="srow"><span data-i="rtime"></span><input type="time" id="rtime" class="fld" style="width:auto;margin:0;padding:6px" value="16:00"></div>
+  <div class="srow"><span data-i="rtime2"></span><input type="time" id="rtime2" class="fld" style="width:auto;margin:0;padding:6px" value="21:00"></div>
+  <button class="btn2" id="rtog" style="margin-top:12px"></button>
+  <div class="sm" id="nstat" style="margin-top:8px"></div>
+  <div class="sm" id="note" style="margin-top:6px"></div>
+  <button class="btn2" id="test" data-i="test" style="margin-top:8px"></button>
+</div>
+
+<div class="panel">
+  <b class="hl" role="heading" aria-level="2" data-i="nsetup"></b>
+  <div class="step"><span class="ico" id="ic1">⚠️</span><span data-i="n_allow"></span><button class="btn2" id="bAllow" data-i="b_allow"></button></div>
+  <div class="step" id="stAlarm"><span class="ico" id="ic2">⚠️</span><span data-i="n_alarm"></span><button class="btn2" id="bAlarm" data-i="b_open"></button></div>
+  <div class="step"><span class="ico">⚠️</span><span data-i="n_batt"></span></div>
+  <div class="sm" id="phoneSteps" style="margin:8px 0"></div>
+  <a class="btn2 lnk" href="https://dontkillmyapp.com/" target="_blank" rel="noopener">dontkillmyapp.com ↗</a>
+  <div class="sm" id="pendInfo" style="margin-top:10px"></div>
+  <button class="btn2" id="bCheck" data-i="b_check" style="margin-top:8px"></button>
+</div>
+
+<div class="panel">
+  <b class="hl" role="heading" aria-level="2" data-i="lk_t"></b>
+  <div class="sm" id="lkstat" style="margin:8px 0 4px"></div>
+  <div class="sm" data-i="lk_hint" style="margin-bottom:10px"></div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn2" id="lkTog"></button><button class="btn2" id="lkChg" style="display:none"></button><button class="btn2" id="lkBio" style="display:none"></button></div>
+</div>
+
+<div class="panel">
+  <b class="hl" role="heading" aria-level="2" data-i="bk_t"></b>
+  <div class="sm" id="bkinfo" style="margin:8px 0"></div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn2" id="bkSave" data-i="bk_save"></button><button class="btn2" id="bkLoad" data-i="bk_load"></button><input type="file" id="bkFile" accept=".json,application/json,text/plain" hidden></div>
+</div>
+
+<div class="panel">
+  <b class="hl" role="heading" aria-level="2" data-i="wdg_t"></b>
+  <div class="sm" style="margin-top:8px" data-i="wdg_h"></div>
+</div>
+
+<div class="panel">
+  <b class="hl" role="heading" aria-level="2" data-i="set"></b>
+  <div class="srow"><span data-i="theme"></span><div class="seg" id="segTheme"><button data-v="dark" data-i="dark"></button><button data-v="light" data-i="light"></button></div></div>
+  <div class="srow"><span data-i="txt"></span><div class="seg" id="segZoom"><button data-v="0.9">A-</button><button data-v="1">A</button><button data-v="1.12">A+</button><button data-v="1.25">A++</button></div></div>
+  <div class="srow"><span data-i="lang"></span><select id="lang" class="fld" style="width:auto;margin:0;padding:6px"><option value="en">English</option><option value="hi">हिन्दी</option><option value="hl">Hinglish</option><option value="or">ଓଡ଼ିଆ</option><option value="bn">বাংলা</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option><option value="pa">ਪੰਜਾਬੀ</option></select></div>
+  <label class="srow"><span data-i="calm"></span><input type="checkbox" id="calmCb" style="width:26px;height:26px"></label>
+</div>
+
+<div class="panel">
+  <button class="holbtn" id="advbtn" aria-expanded="false"><span data-i="adv"></span><span class="arrow">▾</span></button>
+  <div id="advbox" style="display:none;margin-top:12px">
+    <div class="sm" data-i="testd"></div>
+    <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center"><input type="date" id="fake" min="2027-01-01" max="2027-12-31"><button class="btn2" id="realdt" data-i="realdt"></button></div>
+    <div class="srow"><span data-i="yr"></span><select id="yearSel" class="fld" style="width:auto;margin:0;padding:6px"></select></div>
+    <div class="sm" data-i="yr_note" style="margin-top:6px"></div>
+    <div style="margin-top:14px"><button class="btn2" id="reset" data-i="reset"></button></div>
+  </div>
+</div>
+</section>
+
+<nav class="tabbar" id="tabbar" role="tablist">
+  <button role="tab" data-tab="home" class="on" aria-selected="true"><span>🏠</span><small data-i="tab_home"></small></button>
+  <button role="tab" data-tab="rec" aria-selected="false"><span>📒</span><small data-i="tab_rec"></small></button>
+  <button role="tab" data-tab="pau" aria-selected="false"><span>🔁</span><small data-i="tab_pau"></small><em id="tbadge" style="display:none"></em></button>
+  <button role="tab" data-tab="dream" aria-selected="false"><span>🌟</span><small data-i="tab_dream"></small></button>
+  <button role="tab" data-tab="set" aria-selected="false"><span>⚙️</span><small data-i="tab_set"></small><em id="sbadge" style="display:none">!</em></button>
+</nav>
+
+<div class="lockscr" id="lockscr" role="dialog" aria-modal="true">
+  <div class="lbox">
+    <div class="lcoin">🔒</div>
+    <div class="ltitle" id="ltitle"></div>
+    <div class="ldots" id="ldots"><i></i><i></i><i></i><i></i></div>
+    <div class="lmsg" id="lmsg" role="alert"></div>
+    <div class="lpad" id="lpad"></div>
+    <button class="btn2" id="lforgot"></button>
+    <button class="btn2" id="lcancel" style="display:none"></button>
+  </div>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="mbox"><div id="mtxt"></div><div class="mbtns"><button class="btn2" id="mno"></button><button class="mgo" id="myes"></button></div></div></div>
+<script>
+let YEAR=2027;const KEY="save365_v1";
+const CP=(window.Capacitor&&window.Capacitor.Plugins)||{};
+const LN=CP.LocalNotifications||null,PR=CP.Preferences||null,FS=CP.Filesystem||null,SH=CP.Share||null,DV=CP.Device||null,AP=CP.App||null,BIO=CP.BiometricAuthNative||null;
+const K="title tag tot dn left today sel notyet ended flip add addamt flipped added tap soon put m_put m_add pauseon m_pause back rem test on note_w note_a goto hol nat hin mus chr oth rec day dateh allm days norec pau pbtn rbtn pst_on pst_off clear t_miss t_pause t_add b_flip b_add dream dhint dnew dedit dname dprice dphoto save cancel remove dlft dok dso set theme dark light txt lang foot testd reset c_reset c_dd a_name a_perm a_on a_tst n_title n_body mon_of".split(" ");
+const T={
+en:["365 Day Saving\nChallenge 2027","One flip a day,\na little saved every day ✨","Total saved","Days done","Left (max)","Today","Selected","Challenge starts on 1 Jan 2027 ({n} days to go)","The 2027 challenge is over 🎉","🎴 Flip","➕ Add","➕ Add ₹{n}","✅ Flipped","✅ Added","Tap the card","Starting soon","SAVE THIS TODAY","Put ₹{n} aside, then press Add","✅ Day {d}: ₹{n} added to the calendar","⏸ Pause is on","Resume, or pick an older day from the catch-up list","↩ Back to today","🔔 Turn on 4 PM reminder","🧪 Test (10 sec)","✅ ON (4:00 PM)","Reminders work only while the app is open.","Reminder comes at 4 PM even when the app is closed (if that day isn't flipped).","📍 Today","Holidays & festivals","National","Hindu","Muslim","Christian","Sikh · Jain · Buddhist · Other","📒 Savings record","Day","Date","All months","days","No amount added yet","🔁 Pause & Catch-up","⏸ Pause","▶ Resume","⏸ Paused since day {n}. Reminders are off. You can catch up later.","Unwell, travelling or short of money? Pause. Missed days stay in the list below.","🎉 All caught up!","❌ Missed","⏸ Paused","⏳ Add pending","Flip","Add","🌟 My Dream","What are you saving for? Add a name and a photo 💪","➕ Add dream","✏️ Edit","Dream name (e.g. New phone)","Price ₹ (optional)","📷 Choose photo","💾 Save","Cancel","🗑 Remove","{a} of {b} ({p}%) • {c} left","🎉 Dream achieved!","{n} saved so far ✨","⚙️ Settings","Theme","🌙 Dark","☀️ Light","Text size","Language","Every day's saving brings you closer to your dream 💪","For testing, pick a 2027 date. Empty = today's real date.","Reset all","All records will be deleted. Sure?","Remove your dream?","Please enter a dream name","Permission denied. Turn on notifications in phone Settings > Apps.","Reminder ON ✅ every day at 4 PM","Notification in 10 seconds. Close the app now.","💰 Saving Flip Time!","Flip now – Day {n} savings are waiting.","Month {n}/12 • swipe or use ‹ ›"],
+hi:["365 दिन बचत\nचैलेंज 2027","रोज़ एक फ्लिप,\nरोज़ थोड़ी बचत ✨","कुल जमा","दिन पूरे","बाकी (अधिकतम)","आज","चुना हुआ","चैलेंज 1 जनवरी 2027 से शुरू होगा ({n} दिन बाकी)","2027 का चैलेंज पूरा हुआ 🎉","🎴 फ्लिप","➕ जोड़ें","➕ ₹{n} जोड़ें","✅ फ्लिप हो गया","✅ जुड़ गया","कार्ड पर टैप करें","जल्द शुरू होगा","आज यह जमा करें","₹{n} अलग रखें, फिर जोड़ें दबाएँ","✅ दिन {d}: ₹{n} कैलेंडर में जुड़ गया","⏸ पॉज़ चालू है","रिज़्यूम करें, या कैच-अप सूची से पुराना दिन चुनें","↩ आज पर वापस जाएँ","🔔 शाम 4 बजे का रिमाइंडर चालू करें","🧪 टेस्ट (10 सेकंड)","✅ चालू (शाम 4:00)","रिमाइंडर तभी आएगा जब ऐप खुला हो।","ऐप बंद होने पर भी शाम 4 बजे रिमाइंडर आएगा (अगर उस दिन फ्लिप न हुआ हो)।","📍 आज","छुट्टियाँ और त्योहार","राष्ट्रीय","हिंदू","मुस्लिम","ईसाई","सिख · जैन · बौद्ध · अन्य","📒 बचत रिकॉर्ड","दिन","तारीख़","सभी महीने","दिन","अभी कोई रकम नहीं जुड़ी","🔁 पॉज़ और कैच-अप","⏸ पॉज़","▶ रिज़्यूम","⏸ दिन {n} से पॉज़ है। रिमाइंडर बंद हैं। बाद में कैच-अप कर सकते हैं।","बीमार हैं, बाहर हैं या पैसे कम हैं? पॉज़ करें। छूटे दिन नीचे सूची में रहेंगे।","🎉 सब अप टू डेट!","❌ छूटा","⏸ पॉज़","⏳ जोड़ना बाकी","फ्लिप","जोड़ें","🌟 मेरा सपना","किस चीज़ के लिए बचत कर रहे हैं? नाम और फोटो लगाएँ 💪","➕ सपना जोड़ें","✏️ बदलें","सपने का नाम (जैसे: नया फोन)","कीमत ₹ (वैकल्पिक)","📷 फोटो चुनें","💾 सेव","रद्द करें","🗑 हटाएँ","{b} में से {a} ({p}%) • {c} बाकी","🎉 सपना पूरा हुआ!","अब तक {n} जमा ✨","⚙️ सेटिंग्स","थीम","🌙 डार्क","☀️ लाइट","टेक्स्ट साइज़","भाषा","हर दिन की बचत आपको सपने के करीब ले जाती है 💪","टेस्टिंग के लिए 2027 की कोई तारीख़ चुनें। खाली = आज की असली तारीख़।","सब रीसेट करें","पूरा रिकॉर्ड मिट जाएगा। पक्का?","सपना हटाएँ?","सपने का नाम लिखें","अनुमति नहीं मिली। फोन सेटिंग्स > ऐप्स में नोटिफ़िकेशन चालू करें।","रिमाइंडर चालू ✅ रोज़ शाम 4 बजे","10 सेकंड में नोटिफ़िकेशन आएगा। अभी ऐप बंद करें।","💰 बचत फ्लिप का समय!","अभी फ्लिप करें – दिन {n} की बचत बाकी है।","महीना {n}/12 • स्वाइप करें या ‹ › दबाएँ"],
+hl:["365 Din Saving\nChallenge 2027","Roz ek flip,\nroz thodi bachat ✨","Total jama","Din ho gaye","Baaki (max)","Aaj","Chuna hua din","Challenge 1 Jan 2027 se shuru hoga ({n} din baaki)","2027 ka challenge khatam 🎉","🎴 Flip karo","➕ Add karo","➕ Add karo ₹{n}","✅ Flip ho gaya","✅ Add ho gaya","Card pe tap karo","Jaldi shuru hoga","AAJ YE JAMA KARO","₹{n} jama karo, phir Add dabao","✅ Day {d}: ₹{n} calendar me add ho gaya","⏸ Pause chalu hai","Resume karo ya catch-up list se purana din chuno","↩ Aaj ke din par jao","🔔 4 PM Reminder ON karo","🧪 Test (10 sec)","✅ ON (4:00 PM)","Reminder tabhi aayega jab app khula ho.","App band ho tab bhi roz 4 PM reminder aayega (jis din flip na hua ho).","📍 Aaj","Holidays aur festivals","National","Hindu","Muslim","Christian","Sikh · Jain · Buddh · Other","📒 Jama ka record","Day","Date","Saare mahine","din","Abhi koi amount add nahi hua","🔁 Pause aur Catch-up","⏸ Pause karo","▶ Resume karo","⏸ Day {n} se pause chalu hai. Reminder band hai. Baad me catch-up kar sakte ho.","Bimar ho, bahar ho ya paisa kam ho to pause karo. Chhute din niche list me rahenge.","🎉 Koi din baaki nahi, sab up to date!","❌ Miss","⏸ Pause","⏳ Add baaki","Flip karo","Add karo","🌟 Mera Sapna","Kis cheez ke liye bachat kar rahe ho? Naam aur photo lagao 💪","➕ Sapna add karo","✏️ Badlo","Sapna ka naam (jaise: Naya phone)","Kitne ka hai ₹ (optional)","📷 Photo chuno","💾 Save","Cancel","🗑 Hatao","{a} / {b} ({p}%) • {c} baaki","🎉 Sapna poora!","Ab tak {n} jama ✨","⚙️ Settings","Theme","🌙 Dark","☀️ Light","Text size","Language","Har din ki bachat tumhe sapne ke kareeb le jaati hai 💪","Testing ke liye 2027 ki date chuno. Khali = asli aaj ki date.","Reset sab","Pura record delete ho jayega. Pakka?","Sapna hata du?","Sapna ka naam likho","Permission nahi mili. Phone Settings > Apps me Notifications ON karo.","Reminder ON ✅ roz 4 baje","10 second me notification aayega. Abhi app band kar do.","💰 Saving Flip Time!","Abhi flip karo – Day {n} ka paisa jama karna hai.","Mahina {n}/12 • swipe ya ‹ › dabao"],
+or:["365 ଦିନ ସଞ୍ଚୟ\nଚ୍ୟାଲେଞ୍ଜ 2027","ପ୍ରତିଦିନ ଗୋଟିଏ ଫ୍ଲିପ୍,\nପ୍ରତିଦିନ ଟିକିଏ ସଞ୍ଚୟ ✨","ମୋଟ ଜମା","ସରିଥିବା ଦିନ","ବାକି (ସର୍ବାଧିକ)","ଆଜି","ବଛାଯାଇଥିବା","ଚ୍ୟାଲେଞ୍ଜ 1 ଜାନୁଆରୀ 2027 ରୁ ଆରମ୍ଭ ({n} ଦିନ ବାକି)","2027 ଚ୍ୟାଲେଞ୍ଜ ସରିଗଲା 🎉","🎴 ଫ୍ଲିପ୍","➕ ଯୋଡନ୍ତୁ","➕ ₹{n} ଯୋଡନ୍ତୁ","✅ ଫ୍ଲିପ୍ ହେଲା","✅ ଯୋଡ଼ାଗଲା","କାର୍ଡ ଉପରେ ଟ୍ୟାପ୍ କରନ୍ତୁ","ଶୀଘ୍ର ଆରମ୍ଭ","ଆଜି ଏହା ଜମା କରନ୍ତୁ","₹{n} ଅଲଗା ରଖନ୍ତୁ, ତା'ପରେ ଯୋଡନ୍ତୁ ଦବାନ୍ତୁ","✅ ଦିନ {d}: ₹{n} କ୍ୟାଲେଣ୍ଡରରେ ଯୋଡ଼ାଗଲା","⏸ ପଜ୍ ଚାଲୁ ଅଛି","ରିଜ୍ୟୁମ୍ କରନ୍ତୁ କିମ୍ବା କ୍ୟାଚ୍-ଅପ୍ ତାଲିକାରୁ ପୁରୁଣା ଦିନ ବାଛନ୍ତୁ","↩ ଆଜିକୁ ଫେରନ୍ତୁ","🔔 ଅପରାହ୍ନ 4 ଟା ରିମାଇଣ୍ଡର୍ ଚାଲୁ କରନ୍ତୁ","🧪 ଟେଷ୍ଟ (10 ସେକେଣ୍ଡ)","✅ ଚାଲୁ (ଅପରାହ୍ନ 4:00)","ଆପ୍ ଖୋଲା ଥିଲେ ହିଁ ରିମାଇଣ୍ଡର୍ ଆସିବ।","ଆପ୍ ବନ୍ଦ ଥିଲେ ମଧ୍ୟ ଅପରାହ୍ନ 4 ଟାରେ ରିମାଇଣ୍ଡର୍ ଆସିବ (ସେଦିନ ଫ୍ଲିପ୍ ନ ହୋଇଥିଲେ)।","📍 ଆଜି","ଛୁଟି ଓ ପର୍ବପର୍ବାଣି","ଜାତୀୟ","ହିନ୍ଦୁ","ମୁସଲିମ","ଖ୍ରୀଷ୍ଟିୟାନ","ଶିଖ · ଜୈନ · ବୌଦ୍ଧ · ଅନ୍ୟ","📒 ସଞ୍ଚୟ ରେକର୍ଡ","ଦିନ","ତାରିଖ","ସବୁ ମାସ","ଦିନ","ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଟଙ୍କା ଯୋଡ଼ାଯାଇନାହିଁ","🔁 ପଜ୍ ଓ କ୍ୟାଚ୍-ଅପ୍","⏸ ପଜ୍","▶ ରିଜ୍ୟୁମ୍","⏸ ଦିନ {n} ରୁ ପଜ୍ ଅଛି। ରିମାଇଣ୍ଡର୍ ବନ୍ଦ। ପରେ କ୍ୟାଚ୍-ଅପ୍ କରିପାରିବେ।","ଅସୁସ୍ଥ, ବାହାରେ କିମ୍ବା ଟଙ୍କା କମ୍? ପଜ୍ କରନ୍ତୁ। ଛାଡ଼ିଯାଇଥିବା ଦିନ ତଳ ତାଲିକାରେ ରହିବ।","🎉 ସବୁ ଠିକ୍ ଅଛି!","❌ ଛାଡ଼ିଗଲା","⏸ ପଜ୍","⏳ ଯୋଡ଼ିବା ବାକି","ଫ୍ଲିପ୍","ଯୋଡନ୍ତୁ","🌟 ମୋ ସ୍ୱପ୍ନ","କେଉଁଥିପାଇଁ ସଞ୍ଚୟ କରୁଛନ୍ତି? ନାମ ଓ ଫଟୋ ଦିଅନ୍ତୁ 💪","➕ ସ୍ୱପ୍ନ ଯୋଡନ୍ତୁ","✏️ ବଦଳାନ୍ତୁ","ସ୍ୱପ୍ନର ନାମ (ଯେପରି: ନୂଆ ଫୋନ୍)","ମୂଲ୍ୟ ₹ (ଇଚ୍ଛାଧୀନ)","📷 ଫଟୋ ବାଛନ୍ତୁ","💾 ସେଭ୍","ବାତିଲ୍","🗑 ହଟାନ୍ତୁ","{b} ରୁ {a} ({p}%) • {c} ବାକି","🎉 ସ୍ୱପ୍ନ ପୂରଣ ହେଲା!","ଏପର୍ଯ୍ୟନ୍ତ {n} ଜମା ✨","⚙️ ସେଟିଂସ୍","ଥିମ୍","🌙 ଡାର୍କ","☀️ ଲାଇଟ୍","ଲେଖାର ଆକାର","ଭାଷା","ପ୍ରତିଦିନର ସଞ୍ଚୟ ଆପଣଙ୍କୁ ସ୍ୱପ୍ନ ପାଖକୁ ନେଇଯାଏ 💪","ପରୀକ୍ଷା ପାଇଁ 2027 ର ଏକ ତାରିଖ ବାଛନ୍ତୁ। ଖାଲି = ଆଜିର ପ୍ରକୃତ ତାରିଖ।","ସବୁ ରିସେଟ୍","ସମସ୍ତ ରେକର୍ଡ ମାଜିଯିବ। ନିଶ୍ଚିତ?","ସ୍ୱପ୍ନ ହଟାଇବେ?","ସ୍ୱପ୍ନର ନାମ ଲେଖନ୍ତୁ","ଅନୁମତି ମିଳିଲା ନାହିଁ। ଫୋନ୍ ସେଟିଂସ୍ > ଆପ୍ସରେ ନୋଟିଫିକେସନ୍ ଚାଲୁ କରନ୍ତୁ।","ରିମାଇଣ୍ଡର୍ ଚାଲୁ ✅ ପ୍ରତିଦିନ ଅପରାହ୍ନ 4 ଟାରେ","10 ସେକେଣ୍ଡରେ ନୋଟିଫିକେସନ୍ ଆସିବ। ଏବେ ଆପ୍ ବନ୍ଦ କରନ୍ତୁ।","💰 ସଞ୍ଚୟ ଫ୍ଲିପ୍ ସମୟ!","ଏବେ ଫ୍ଲିପ୍ କରନ୍ତୁ – ଦିନ {n} ର ସଞ୍ଚୟ ବାକି ଅଛି।","ମାସ {n}/12 • ସ୍ୱାଇପ୍ କରନ୍ତୁ କିମ୍ବା ‹ › ଦବାନ୍ତୁ"],
+bn:["365 দিনের সঞ্চয়\nচ্যালেঞ্জ 2027","প্রতিদিন একটি ফ্লিপ,\nপ্রতিদিন একটু সঞ্চয় ✨","মোট জমা","সম্পন্ন দিন","বাকি (সর্বোচ্চ)","আজ","নির্বাচিত","চ্যালেঞ্জ 1 জানুয়ারি 2027 থেকে শুরু ({n} দিন বাকি)","2027 এর চ্যালেঞ্জ শেষ 🎉","🎴 ফ্লিপ","➕ যোগ করুন","➕ ₹{n} যোগ করুন","✅ ফ্লিপ হয়েছে","✅ যোগ হয়েছে","কার্ডে ট্যাপ করুন","শীঘ্রই শুরু","আজ এটি জমা করুন","₹{n} আলাদা রাখুন, তারপর যোগ করুন চাপুন","✅ দিন {d}: ₹{n} ক্যালেন্ডারে যোগ হয়েছে","⏸ পজ চালু আছে","রিজিউম করুন বা ক্যাচ-আপ তালিকা থেকে পুরনো দিন বাছুন","↩ আজকে ফিরে যান","🔔 বিকেল 4টার রিমাইন্ডার চালু করুন","🧪 টেস্ট (10 সেকেন্ড)","✅ চালু (বিকেল 4:00)","অ্যাপ খোলা থাকলেই রিমাইন্ডার আসবে।","অ্যাপ বন্ধ থাকলেও বিকেল 4টায় রিমাইন্ডার আসবে (সেদিন ফ্লিপ না হলে)।","📍 আজ","ছুটি ও উৎসব","জাতীয়","হিন্দু","মুসলিম","খ্রিস্টান","শিখ · জৈন · বৌদ্ধ · অন্যান্য","📒 সঞ্চয়ের রেকর্ড","দিন","তারিখ","সব মাস","দিন","এখনও কোনো টাকা যোগ হয়নি","🔁 পজ ও ক্যাচ-আপ","⏸ পজ","▶ রিজিউম","⏸ দিন {n} থেকে পজ। রিমাইন্ডার বন্ধ। পরে ক্যাচ-আপ করতে পারবেন।","অসুস্থ, বাইরে বা টাকা কম? পজ করুন। বাদ পড়া দিন নিচের তালিকায় থাকবে।","🎉 সব ঠিক আছে!","❌ বাদ পড়েছে","⏸ পজ","⏳ যোগ করা বাকি","ফ্লিপ","যোগ করুন","🌟 আমার স্বপ্ন","কীসের জন্য সঞ্চয় করছেন? নাম ও ছবি দিন 💪","➕ স্বপ্ন যোগ করুন","✏️ বদলান","স্বপ্নের নাম (যেমন: নতুন ফোন)","দাম ₹ (ঐচ্ছিক)","📷 ছবি বাছুন","💾 সেভ","বাতিল","🗑 সরান","{b} এর মধ্যে {a} ({p}%) • {c} বাকি","🎉 স্বপ্ন পূরণ হয়েছে!","এ পর্যন্ত {n} জমা ✨","⚙️ সেটিংস","থিম","🌙 ডার্ক","☀️ লাইট","লেখার আকার","ভাষা","প্রতিদিনের সঞ্চয় আপনাকে স্বপ্নের কাছে নিয়ে যায় 💪","পরীক্ষার জন্য 2027 এর একটি তারিখ বাছুন। ফাঁকা = আজকের আসল তারিখ।","সব রিসেট","সব রেকর্ড মুছে যাবে। নিশ্চিত?","স্বপ্ন সরাবেন?","স্বপ্নের নাম লিখুন","অনুমতি পাওয়া যায়নি। ফোন সেটিংস > অ্যাপসে নোটিফিকেশন চালু করুন।","রিমাইন্ডার চালু ✅ প্রতিদিন বিকেল 4টায়","10 সেকেন্ডে নোটিফিকেশন আসবে। এখন অ্যাপ বন্ধ করুন।","💰 সঞ্চয় ফ্লিপের সময়!","এখন ফ্লিপ করুন – দিন {n} এর সঞ্চয় বাকি।","মাস {n}/12 • সোয়াইপ করুন বা ‹ › চাপুন"],
+ta:["365 நாள் சேமிப்பு\nசவால் 2027","தினமும் ஒரு ஃபிளிப்,\nதினமும் கொஞ்சம் சேமிப்பு ✨","மொத்த சேமிப்பு","முடிந்த நாட்கள்","மீதம் (அதிகபட்சம்)","இன்று","தேர்ந்தது","சவால் 1 ஜனவரி 2027 அன்று தொடங்கும் ({n} நாட்கள் உள்ளன)","2027 சவால் முடிந்தது 🎉","🎴 ஃபிளிப்","➕ சேர்","➕ ₹{n} சேர்","✅ ஃபிளிப் ஆனது","✅ சேர்க்கப்பட்டது","கார்டைத் தட்டவும்","விரைவில் தொடங்கும்","இன்று இதை சேமிக்கவும்","₹{n} தனியாக வைத்து, பிறகு சேர் அழுத்தவும்","✅ நாள் {d}: ₹{n} நாட்காட்டியில் சேர்க்கப்பட்டது","⏸ இடைநிறுத்தம் இயக்கத்தில்","தொடரவும், அல்லது கேட்ச்-அப் பட்டியலில் பழைய நாளைத் தேர்ந்தெடுக்கவும்","↩ இன்றுக்குத் திரும்பு","🔔 மாலை 4 மணி நினைவூட்டலை இயக்கு","🧪 சோதனை (10 வினாடி)","✅ இயக்கம் (மாலை 4:00)","செயலி திறந்திருக்கும்போது மட்டுமே நினைவூட்டல் வரும்.","செயலி மூடியிருந்தாலும் மாலை 4 மணிக்கு நினைவூட்டல் வரும் (அன்று ஃபிளிப் செய்யவில்லை என்றால்).","📍 இன்று","விடுமுறைகள் & பண்டிகைகள்","தேசிய","இந்து","முஸ்லிம்","கிறிஸ்தவ","சீக்கியம் · சமணம் · பௌத்தம் · பிற","📒 சேமிப்பு பதிவு","நாள்","தேதி","எல்லா மாதங்கள்","நாட்கள்","இன்னும் தொகை எதுவும் சேர்க்கப்படவில்லை","🔁 இடைநிறுத்தம் & கேட்ச்-அப்","⏸ இடைநிறுத்து","▶ தொடர்","⏸ நாள் {n} முதல் இடைநிறுத்தம். நினைவூட்டல் இல்லை. பின்னர் கேட்ச்-அப் செய்யலாம்.","உடல்நலமில்லையா, பயணமா, பணம் குறைவா? இடைநிறுத்துங்கள். விடுபட்ட நாட்கள் கீழே பட்டியலில் இருக்கும்.","🎉 எல்லாம் சரியாக உள்ளது!","❌ தவறியது","⏸ இடைநிறுத்தம்","⏳ சேர்க்க வேண்டும்","ஃபிளிப்","சேர்","🌟 என் கனவு","எதற்காக சேமிக்கிறீர்கள்? பெயரும் புகைப்படமும் சேர்க்கவும் 💪","➕ கனவைச் சேர்","✏️ மாற்று","கனவின் பெயர் (எ.கா: புதிய போன்)","விலை ₹ (விருப்பம்)","📷 புகைப்படம் தேர்வு","💾 சேமி","ரத்து","🗑 நீக்கு","{b} இல் {a} ({p}%) • {c} மீதம்","🎉 கனவு நிறைவேறியது!","இதுவரை {n} சேமிப்பு ✨","⚙️ அமைப்புகள்","தீம்","🌙 இருள்","☀️ ஒளி","எழுத்து அளவு","மொழி","ஒவ்வொரு நாள் சேமிப்பும் உங்களை கனவுக்கு அருகில் கொண்டு செல்லும் 💪","சோதனைக்கு 2027 இல் ஒரு தேதியைத் தேர்ந்தெடுக்கவும். காலி = இன்றைய உண்மையான தேதி.","அனைத்தையும் ரீசெட்","அனைத்து பதிவுகளும் அழியும். உறுதியா?","கனவை நீக்கவா?","கனவின் பெயரை உள்ளிடவும்","அனுமதி கிடைக்கவில்லை. போன் அமைப்புகள் > ஆப்ஸ் இல் அறிவிப்புகளை இயக்கவும்.","நினைவூட்டல் இயக்கம் ✅ தினமும் மாலை 4 மணிக்கு","10 வினாடியில் அறிவிப்பு வரும். இப்போது செயலியை மூடவும்.","💰 சேமிப்பு ஃபிளிப் நேரம்!","இப்போதே ஃபிளிப் செய்யுங்கள் – நாள் {n} சேமிப்பு காத்திருக்கிறது.","மாதம் {n}/12 • ஸ்வைப் செய்யவும் அல்லது ‹ › அழுத்தவும்"],
+te:["365 రోజుల పొదుపు\nఛాలెంజ్ 2027","రోజుకు ఒక ఫ్లిప్,\nరోజూ కొంచెం పొదుపు ✨","మొత్తం పొదుపు","పూర్తైన రోజులు","మిగిలినది (గరిష్టం)","ఈ రోజు","ఎంచుకున్నది","ఛాలెంజ్ 1 జనవరి 2027న మొదలవుతుంది ({n} రోజులు మిగిలి ఉన్నాయి)","2027 ఛాలెంజ్ ముగిసింది 🎉","🎴 ఫ్లిప్","➕ జోడించు","➕ ₹{n} జోడించు","✅ ఫ్లిప్ అయింది","✅ జోడించబడింది","కార్డ్‌ను తాకండి","త్వరలో మొదలవుతుంది","ఈ రోజు ఇది పొదుపు చేయండి","₹{n} పక్కన పెట్టి, తర్వాత జోడించు నొక్కండి","✅ రోజు {d}: ₹{n} క్యాలెండర్‌లో జోడించబడింది","⏸ పాజ్ ఆన్‌లో ఉంది","రెజ్యూమ్ చేయండి లేదా క్యాచ్-అప్ జాబితా నుండి పాత రోజును ఎంచుకోండి","↩ ఈ రోజుకు తిరిగి వెళ్ళండి","🔔 సాయంత్రం 4 గంటల రిమైండర్ ఆన్ చేయండి","🧪 టెస్ట్ (10 సెకన్లు)","✅ ఆన్ (సాయంత్రం 4:00)","యాప్ తెరిచి ఉన్నప్పుడు మాత్రమే రిమైండర్ వస్తుంది.","యాప్ మూసి ఉన్నా సాయంత్రం 4 గంటలకు రిమైండర్ వస్తుంది (ఆ రోజు ఫ్లిప్ చేయకపోతే).","📍 ఈ రోజు","సెలవులు & పండుగలు","జాతీయ","హిందూ","ముస్లిం","క్రైస్తవ","సిక్కు · జైన · బౌద్ధ · ఇతర","📒 పొదుపు రికార్డు","రోజు","తేదీ","అన్ని నెలలు","రోజులు","ఇంకా ఏ మొత్తం జోడించలేదు","🔁 పాజ్ & క్యాచ్-అప్","⏸ పాజ్","▶ రెజ్యూమ్","⏸ రోజు {n} నుండి పాజ్. రిమైండర్లు ఆఫ్. తర్వాత క్యాచ్-అప్ చేయవచ్చు.","అనారోగ్యమా, ప్రయాణమా, డబ్బు తక్కువా? పాజ్ చేయండి. మిస్ అయిన రోజులు కింద జాబితాలో ఉంటాయి.","🎉 అన్నీ అప్‌డేట్!","❌ మిస్ అయింది","⏸ పాజ్","⏳ జోడించాలి","ఫ్లిప్","జోడించు","🌟 నా కల","దేనికోసం పొదుపు చేస్తున్నారు? పేరు, ఫోటో జోడించండి 💪","➕ కల జోడించు","✏️ మార్చు","కల పేరు (ఉదా: కొత్త ఫోన్)","ధర ₹ (ఐచ్ఛికం)","📷 ఫోటో ఎంచుకోండి","💾 సేవ్","రద్దు","🗑 తొలగించు","{b} లో {a} ({p}%) • {c} మిగిలింది","🎉 కల నెరవేరింది!","ఇప్పటివరకు {n} పొదుపు ✨","⚙️ సెట్టింగ్స్","థీమ్","🌙 డార్క్","☀️ లైట్","అక్షరాల పరిమాణం","భాష","ప్రతి రోజు పొదుపు మిమ్మల్ని కలకు దగ్గర చేస్తుంది 💪","టెస్టింగ్ కోసం 2027లో ఒక తేదీని ఎంచుకోండి. ఖాళీ = నిజమైన ఈ రోజు తేదీ.","అన్నీ రీసెట్","మొత్తం రికార్డు తొలగిపోతుంది. ఖచ్చితమా?","కలను తొలగించాలా?","కల పేరు నమోదు చేయండి","అనుమతి లభించలేదు. ఫోన్ సెట్టింగ్స్ > యాప్స్ లో నోటిఫికేషన్లు ఆన్ చేయండి.","రిమైండర్ ఆన్ ✅ ప్రతిరోజూ సాయంత్రం 4 గంటలకు","10 సెకన్లలో నోటిఫికేషన్ వస్తుంది. ఇప్పుడు యాప్ మూసివేయండి.","💰 పొదుపు ఫ్లిప్ సమయం!","ఇప్పుడే ఫ్లిప్ చేయండి – రోజు {n} పొదుపు వేచి ఉంది.","నెల {n}/12 • స్వైప్ చేయండి లేదా ‹ › నొక్కండి"],
+pa:["365 ਦਿਨ ਬੱਚਤ\nਚੈਲੰਜ 2027","ਹਰ ਰੋਜ਼ ਇੱਕ ਫਲਿੱਪ,\nਹਰ ਰੋਜ਼ ਥੋੜ੍ਹੀ ਬੱਚਤ ✨","ਕੁੱਲ ਜਮ੍ਹਾਂ","ਪੂਰੇ ਦਿਨ","ਬਾਕੀ (ਵੱਧ ਤੋਂ ਵੱਧ)","ਅੱਜ","ਚੁਣਿਆ ਦਿਨ","ਚੈਲੰਜ 1 ਜਨਵਰੀ 2027 ਤੋਂ ਸ਼ੁਰੂ ਹੋਵੇਗਾ ({n} ਦਿਨ ਬਾਕੀ)","2027 ਦਾ ਚੈਲੰਜ ਮੁੱਕ ਗਿਆ 🎉","🎴 ਫਲਿੱਪ","➕ ਜੋੜੋ","➕ ₹{n} ਜੋੜੋ","✅ ਫਲਿੱਪ ਹੋ ਗਿਆ","✅ ਜੁੜ ਗਿਆ","ਕਾਰਡ ਉੱਤੇ ਟੈਪ ਕਰੋ","ਜਲਦੀ ਸ਼ੁਰੂ ਹੋਵੇਗਾ","ਅੱਜ ਇਹ ਜਮ੍ਹਾਂ ਕਰੋ","₹{n} ਵੱਖ ਰੱਖੋ, ਫਿਰ ਜੋੜੋ ਦਬਾਓ","✅ ਦਿਨ {d}: ₹{n} ਕੈਲੰਡਰ ਵਿੱਚ ਜੁੜ ਗਿਆ","⏸ ਪੌਜ਼ ਚਾਲੂ ਹੈ","ਰਿਜ਼ਿਊਮ ਕਰੋ ਜਾਂ ਕੈਚ-ਅੱਪ ਸੂਚੀ ਵਿੱਚੋਂ ਪੁਰਾਣਾ ਦਿਨ ਚੁਣੋ","↩ ਅੱਜ ਤੇ ਵਾਪਸ ਜਾਓ","🔔 ਸ਼ਾਮ 4 ਵਜੇ ਦਾ ਰਿਮਾਈਂਡਰ ਚਾਲੂ ਕਰੋ","🧪 ਟੈਸਟ (10 ਸਕਿੰਟ)","✅ ਚਾਲੂ (ਸ਼ਾਮ 4:00)","ਰਿਮਾਈਂਡਰ ਤਾਂ ਹੀ ਆਵੇਗਾ ਜਦੋਂ ਐਪ ਖੁੱਲ੍ਹੀ ਹੋਵੇ।","ਐਪ ਬੰਦ ਹੋਣ ਤੇ ਵੀ ਸ਼ਾਮ 4 ਵਜੇ ਰਿਮਾਈਂਡਰ ਆਵੇਗਾ (ਜੇ ਉਸ ਦਿਨ ਫਲਿੱਪ ਨਾ ਹੋਇਆ ਹੋਵੇ)।","📍 ਅੱਜ","ਛੁੱਟੀਆਂ ਅਤੇ ਤਿਉਹਾਰ","ਰਾਸ਼ਟਰੀ","ਹਿੰਦੂ","ਮੁਸਲਿਮ","ਈਸਾਈ","ਸਿੱਖ · ਜੈਨ · ਬੋਧੀ · ਹੋਰ","📒 ਬੱਚਤ ਰਿਕਾਰਡ","ਦਿਨ","ਤਾਰੀਖ਼","ਸਾਰੇ ਮਹੀਨੇ","ਦਿਨ","ਹਾਲੇ ਕੋਈ ਰਕਮ ਨਹੀਂ ਜੁੜੀ","🔁 ਪੌਜ਼ ਅਤੇ ਕੈਚ-ਅੱਪ","⏸ ਪੌਜ਼","▶ ਰਿਜ਼ਿਊਮ","⏸ ਦਿਨ {n} ਤੋਂ ਪੌਜ਼ ਹੈ। ਰਿਮਾਈਂਡਰ ਬੰਦ ਹਨ। ਬਾਅਦ ਵਿੱਚ ਕੈਚ-ਅੱਪ ਕਰ ਸਕਦੇ ਹੋ।","ਬਿਮਾਰ ਹੋ, ਬਾਹਰ ਹੋ ਜਾਂ ਪੈਸੇ ਘੱਟ ਹਨ? ਪੌਜ਼ ਕਰੋ। ਛੁੱਟੇ ਦਿਨ ਹੇਠਾਂ ਸੂਚੀ ਵਿੱਚ ਰਹਿਣਗੇ।","🎉 ਸਭ ਅੱਪ ਟੂ ਡੇਟ!","❌ ਛੁੱਟ ਗਿਆ","⏸ ਪੌਜ਼","⏳ ਜੋੜਨਾ ਬਾਕੀ","ਫਲਿੱਪ","ਜੋੜੋ","🌟 ਮੇਰਾ ਸੁਪਨਾ","ਕਿਸ ਲਈ ਬੱਚਤ ਕਰ ਰਹੇ ਹੋ? ਨਾਮ ਅਤੇ ਫੋਟੋ ਲਗਾਓ 💪","➕ ਸੁਪਨਾ ਜੋੜੋ","✏️ ਬਦਲੋ","ਸੁਪਨੇ ਦਾ ਨਾਮ (ਜਿਵੇਂ: ਨਵਾਂ ਫ਼ੋਨ)","ਕੀਮਤ ₹ (ਵਿਕਲਪਿਕ)","📷 ਫੋਟੋ ਚੁਣੋ","💾 ਸੇਵ","ਰੱਦ ਕਰੋ","🗑 ਹਟਾਓ","{b} ਵਿੱਚੋਂ {a} ({p}%) • {c} ਬਾਕੀ","🎉 ਸੁਪਨਾ ਪੂਰਾ ਹੋਇਆ!","ਹੁਣ ਤੱਕ {n} ਜਮ੍ਹਾਂ ✨","⚙️ ਸੈਟਿੰਗਾਂ","ਥੀਮ","🌙 ਡਾਰਕ","☀️ ਲਾਈਟ","ਟੈਕਸਟ ਸਾਈਜ਼","ਭਾਸ਼ਾ","ਹਰ ਦਿਨ ਦੀ ਬੱਚਤ ਤੁਹਾਨੂੰ ਸੁਪਨੇ ਦੇ ਨੇੜੇ ਲੈ ਜਾਂਦੀ ਹੈ 💪","ਟੈਸਟਿੰਗ ਲਈ 2027 ਦੀ ਕੋਈ ਤਾਰੀਖ਼ ਚੁਣੋ। ਖਾਲੀ = ਅੱਜ ਦੀ ਅਸਲੀ ਤਾਰੀਖ਼।","ਸਭ ਰੀਸੈੱਟ","ਸਾਰਾ ਰਿਕਾਰਡ ਮਿਟ ਜਾਵੇਗਾ। ਪੱਕਾ?","ਸੁਪਨਾ ਹਟਾਉਣਾ ਹੈ?","ਸੁਪਨੇ ਦਾ ਨਾਮ ਲਿਖੋ","ਇਜਾਜ਼ਤ ਨਹੀਂ ਮਿਲੀ। ਫ਼ੋਨ ਸੈਟਿੰਗਾਂ > ਐਪਸ ਵਿੱਚ ਨੋਟੀਫਿਕੇਸ਼ਨ ਚਾਲੂ ਕਰੋ।","ਰਿਮਾਈਂਡਰ ਚਾਲੂ ✅ ਹਰ ਰੋਜ਼ ਸ਼ਾਮ 4 ਵਜੇ","10 ਸਕਿੰਟ ਵਿੱਚ ਨੋਟੀਫਿਕੇਸ਼ਨ ਆਵੇਗਾ। ਹੁਣ ਐਪ ਬੰਦ ਕਰੋ।","💰 ਬੱਚਤ ਫਲਿੱਪ ਦਾ ਸਮਾਂ!","ਹੁਣੇ ਫਲਿੱਪ ਕਰੋ – ਦਿਨ {n} ਦੀ ਬੱਚਤ ਬਾਕੀ ਹੈ।","ਮਹੀਨਾ {n}/12 • ਸਵਾਈਪ ਕਰੋ ਜਾਂ ‹ › ਦਬਾਓ"]
+};
+const EXTRA={en:["Home","Record","Catch-up","Dream","Settings","Reminder"],hi:["होम","रिकॉर्ड","कैच-अप","सपना","सेटिंग्स","रिमाइंडर"],hl:["Home","Record","Catch-up","Sapna","Settings","Reminder"],or:["ହୋମ୍","ରେକର୍ଡ","କ୍ୟାଚ୍-ଅପ୍","ସ୍ୱପ୍ନ","ସେଟିଂସ୍","ରିମାଇଣ୍ଡର୍"],bn:["হোম","রেকর্ড","ক্যাচ-আপ","স্বপ্ন","সেটিংস","রিমাইন্ডার"],ta:["முகப்பு","பதிவு","கேட்ச்-அப்","கனவு","அமைப்புகள்","நினைவூட்டல்"],te:["హోమ్","రికార్డు","క్యాచ్-అప్","కల","సెట్టింగ్స్","రిమైండర్"],pa:["ਹੋਮ","ਰਿਕਾਰਡ","ਕੈਚ-ਅੱਪ","ਸੁਪਨਾ","ਸੈਟਿੰਗਾਂ","ਰਿਮਾਈਂਡਰ"]};
+for(const l in EXTRA)T[l].push(...EXTRA[l]);
+K.push("tab_home","tab_rec","tab_pau","tab_dream","tab_set","remh");
+const EX2={en:["OK","Use real date"],hi:["ठीक है","असली तारीख़"],hl:["OK","Asli date"],or:["ଠିକ୍ ଅଛି","ପ୍ରକୃତ ତାରିଖ"],bn:["ঠিক আছে","আসল তারিখ"],ta:["சரி","உண்மையான தேதி"],te:["సరే","నిజమైన తేదీ"],pa:["ਠੀਕ ਹੈ","ਅਸਲੀ ਤਾਰੀਖ਼"]};
+for(const l in EX2)T[l].push(...EX2[l]);K.push("ok","realdt");
+const EX3={
+en:["🔔 Notification setup","Reminder time","🔔 Reminders: ON (tap to turn off)","🔕 Reminders: OFF (tap to turn on)","Notifications allowed","Alarms & reminders allowed","Battery set to Unrestricted (do this by hand)","Allow","Open settings","🔄 Check again","{n} reminders scheduled, next: {d}","No reminders scheduled yet","Steps for your phone ({b})","↩ Undo","Undo this Add? The amount stays reserved, you can add it again later.","💾 Backup & Restore","Save backup","Restore backup","Last backup: {d}","No backup yet. Please take one.","⚠️ Last backup is over 30 days old","Replace ALL current data with this backup?","This is not a valid backup file","Backup restored ✅","📤 Export & Share","📄 CSV","📕 PDF","🖼 Share card","SAVED SO FAR","days done","📱 Home-screen widget","Long-press the home screen → Widgets → 365 Saving. It updates when you leave the app.","Reduce animations","✅ Done ₹{n}","I saved {n} in the 365 Day Saving Challenge 2027! 💪","Could not complete. Please try again."],
+hi:["🔔 नोटिफ़िकेशन सेटअप","रिमाइंडर का समय","🔔 रिमाइंडर: चालू (बंद करने के लिए टैप करें)","🔕 रिमाइंडर: बंद (चालू करने के लिए टैप करें)","नोटिफ़िकेशन की अनुमति मिली","अलार्म और रिमाइंडर की अनुमति मिली","बैटरी 'Unrestricted' पर करें (हाथ से करना होगा)","अनुमति दें","सेटिंग्स खोलें","🔄 फिर से जाँचें","{n} रिमाइंडर सेट हैं, अगला: {d}","अभी कोई रिमाइंडर सेट नहीं है","आपके फोन के स्टेप ({b})","↩ वापस लें","यह जोड़ना वापस लें? रकम सुरक्षित रहेगी, बाद में फिर जोड़ सकते हैं।","💾 बैकअप और रिस्टोर","बैकअप सेव करें","बैकअप रिस्टोर करें","आखिरी बैकअप: {d}","अभी तक बैकअप नहीं लिया। कृपया लें।","⚠️ आखिरी बैकअप 30 दिन से पुराना है","मौजूदा सारा डेटा इस बैकअप से बदल दें?","यह सही बैकअप फ़ाइल नहीं है","बैकअप रिस्टोर हो गया ✅","📤 एक्सपोर्ट और शेयर","📄 CSV","📕 PDF","🖼 शेयर कार्ड","अब तक जमा","दिन पूरे","📱 होम-स्क्रीन विजेट","होम स्क्रीन को देर तक दबाएँ → विजेट → 365 Saving। ऐप से बाहर आते ही यह अपडेट होता है।","एनिमेशन कम करें","✅ हो गया ₹{n}","मैंने 365 दिन बचत चैलेंज 2027 में {n} जमा किए! 💪","पूरा नहीं हो सका। फिर कोशिश करें।"],
+hl:["🔔 Notification setup","Reminder ka time","🔔 Reminder: ON (band karne ke liye tap karo)","🔕 Reminder: OFF (chalu karne ke liye tap karo)","Notification allowed hai","Alarms & reminders allowed hai","Battery 'Unrestricted' karo (haath se karna hoga)","Allow karo","Settings kholo","🔄 Dobara check karo","{n} reminder set hain, agla: {d}","Abhi koi reminder set nahi hai","Aapke phone ke steps ({b})","↩ Undo","Ye Add undo karna hai? Amount reserved rahega, baad me dobara add kar sakte ho.","💾 Backup aur Restore","Backup save karo","Backup restore karo","Aakhri backup: {d}","Abhi tak backup nahi liya. Zaroor lo.","⚠️ Aakhri backup 30 din se purana hai","Abhi ka SARA data is backup se badal du?","Ye sahi backup file nahi hai","Backup restore ho gaya ✅","📤 Export aur Share","📄 CSV","📕 PDF","🖼 Share card","AB TAK JAMA","din ho gaye","📱 Home-screen widget","Home screen par dabake rakho → Widgets → 365 Saving. App se bahar aate hi update hota hai.","Animation kam karo","✅ Ho gaya ₹{n}","Maine 365 Day Saving Challenge 2027 me {n} jama kiye! 💪","Ho nahi paya. Dobara try karo."],
+or:["🔔 ନୋଟିଫିକେସନ୍ ସେଟଅପ୍","ରିମାଇଣ୍ଡର୍ ସମୟ","🔔 ରିମାଇଣ୍ଡର୍: ଚାଲୁ (ବନ୍ଦ କରିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ)","🔕 ରିମାଇଣ୍ଡର୍: ବନ୍ଦ (ଚାଲୁ କରିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ)","ନୋଟିଫିକେସନ୍ ଅନୁମତି ମିଳିଛି","ଆଲାର୍ମ ଓ ରିମାଇଣ୍ଡର୍ ଅନୁମତି ମିଳିଛି","ବ୍ୟାଟେରୀ 'Unrestricted' କରନ୍ତୁ (ନିଜେ କରିବାକୁ ହେବ)","ଅନୁମତି ଦିଅନ୍ତୁ","ସେଟିଂସ୍ ଖୋଲନ୍ତୁ","🔄 ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ","{n} ରିମାଇଣ୍ଡର୍ ସେଟ୍ ଅଛି, ପରବର୍ତ୍ତୀ: {d}","ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ରିମାଇଣ୍ଡର୍ ସେଟ୍ ହୋଇନାହିଁ","ଆପଣଙ୍କ ଫୋନ୍ ପାଇଁ ଷ୍ଟେପ୍ ({b})","↩ ଫେରାନ୍ତୁ","ଏହି ଯୋଡ଼ିବା ଫେରାଇବେ? ଟଙ୍କା ସଂରକ୍ଷିତ ରହିବ, ପରେ ପୁଣି ଯୋଡ଼ିପାରିବେ।","💾 ବ୍ୟାକଅପ୍ ଓ ରିଷ୍ଟୋର୍","ବ୍ୟାକଅପ୍ ସେଭ୍ କରନ୍ତୁ","ବ୍ୟାକଅପ୍ ରିଷ୍ଟୋର୍ କରନ୍ତୁ","ଶେଷ ବ୍ୟାକଅପ୍: {d}","ଏପର୍ଯ୍ୟନ୍ତ ବ୍ୟାକଅପ୍ ନାହିଁ। ଦୟାକରି ନିଅନ୍ତୁ।","⚠️ ଶେଷ ବ୍ୟାକଅପ୍ 30 ଦିନରୁ ପୁରୁଣା","ବର୍ତ୍ତମାନର ସମସ୍ତ ଡାଟା ଏହି ବ୍ୟାକଅପ୍ ଦ୍ୱାରା ବଦଳାଇବେ?","ଏହା ବୈଧ ବ୍ୟାକଅପ୍ ଫାଇଲ୍ ନୁହେଁ","ବ୍ୟାକଅପ୍ ରିଷ୍ଟୋର୍ ହେଲା ✅","📤 ଏକ୍ସପୋର୍ଟ ଓ ଶେୟାର୍","📄 CSV","📕 PDF","🖼 ଶେୟାର୍ କାର୍ଡ","ଏପର୍ଯ୍ୟନ୍ତ ଜମା","ଦିନ ସରିଛି","📱 ହୋମ୍ ସ୍କ୍ରିନ୍ ୱିଜେଟ୍","ହୋମ୍ ସ୍କ୍ରିନ୍ ଦବାଇ ଧରନ୍ତୁ → ୱିଜେଟ୍ → 365 Saving। ଆପ୍ ବାହାରକୁ ଆସିଲେ ଅପଡେଟ୍ ହୁଏ।","ଆନିମେସନ୍ କମ୍ କରନ୍ତୁ","✅ ହୋଇଗଲା ₹{n}","ମୁଁ 365 ଦିନ ସଞ୍ଚୟ ଚ୍ୟାଲେଞ୍ଜ 2027 ରେ {n} ଜମା କଲି! 💪","ସମ୍ପୂର୍ଣ୍ଣ ହେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"],
+bn:["🔔 নোটিফিকেশন সেটআপ","রিমাইন্ডারের সময়","🔔 রিমাইন্ডার: চালু (বন্ধ করতে ট্যাপ করুন)","🔕 রিমাইন্ডার: বন্ধ (চালু করতে ট্যাপ করুন)","নোটিফিকেশনের অনুমতি আছে","অ্যালার্ম ও রিমাইন্ডারের অনুমতি আছে","ব্যাটারি 'Unrestricted' করুন (নিজে করতে হবে)","অনুমতি দিন","সেটিংস খুলুন","🔄 আবার দেখুন","{n}টি রিমাইন্ডার সেট আছে, পরেরটি: {d}","এখনও কোনো রিমাইন্ডার সেট নেই","আপনার ফোনের ধাপ ({b})","↩ ফিরিয়ে নিন","এই যোগ ফিরিয়ে নেবেন? টাকা সংরক্ষিত থাকবে, পরে আবার যোগ করতে পারবেন।","💾 ব্যাকআপ ও রিস্টোর","ব্যাকআপ সেভ করুন","ব্যাকআপ রিস্টোর করুন","শেষ ব্যাকআপ: {d}","এখনও ব্যাকআপ নেওয়া হয়নি। দয়া করে নিন।","⚠️ শেষ ব্যাকআপ 30 দিনের বেশি পুরনো","বর্তমান সব ডেটা এই ব্যাকআপ দিয়ে বদলাবেন?","এটি সঠিক ব্যাকআপ ফাইল নয়","ব্যাকআপ রিস্টোর হয়েছে ✅","📤 এক্সপোর্ট ও শেয়ার","📄 CSV","📕 PDF","🖼 শেয়ার কার্ড","এ পর্যন্ত জমা","দিন সম্পন্ন","📱 হোম-স্ক্রিন উইজেট","হোম স্ক্রিন চেপে ধরুন → উইজেট → 365 Saving। অ্যাপ থেকে বের হলে আপডেট হয়।","অ্যানিমেশন কমান","✅ হয়ে গেছে ₹{n}","আমি 365 দিনের সঞ্চয় চ্যালেঞ্জ 2027-এ {n} জমিয়েছি! 💪","সম্পন্ন করা যায়নি। আবার চেষ্টা করুন।"],
+ta:["🔔 அறிவிப்பு அமைப்பு","நினைவூட்டல் நேரம்","🔔 நினைவூட்டல்: இயக்கம் (நிறுத்த தட்டவும்)","🔕 நினைவூட்டல்: நிறுத்தம் (இயக்க தட்டவும்)","அறிவிப்புகளுக்கு அனுமதி உள்ளது","அலாரம் & நினைவூட்டல் அனுமதி உள்ளது","பேட்டரியை 'Unrestricted' ஆக்கவும் (கைமுறையாக)","அனுமதி","அமைப்புகளைத் திற","🔄 மீண்டும் சரிபார்","{n} நினைவூட்டல்கள் அமைக்கப்பட்டன, அடுத்தது: {d}","இன்னும் நினைவூட்டல் அமைக்கப்படவில்லை","உங்கள் போனுக்கான படிகள் ({b})","↩ திரும்பப்பெறு","இந்த சேர்ப்பை திரும்பப்பெறவா? தொகை ஒதுக்கப்பட்டே இருக்கும், பின்னர் மீண்டும் சேர்க்கலாம்.","💾 காப்புப்பிரதி & மீட்டமை","காப்புப்பிரதி சேமி","காப்புப்பிரதியை மீட்டமை","கடைசி காப்புப்பிரதி: {d}","இன்னும் காப்புப்பிரதி இல்லை. தயவுசெய்து எடுக்கவும்.","⚠️ கடைசி காப்புப்பிரதி 30 நாட்களுக்கு மேல் பழையது","தற்போதைய எல்லா தரவையும் இந்த காப்புப்பிரதியால் மாற்றவா?","இது சரியான காப்புப்பிரதி கோப்பு அல்ல","காப்புப்பிரதி மீட்டமைக்கப்பட்டது ✅","📤 ஏற்றுமதி & பகிர்","📄 CSV","📕 PDF","🖼 பகிர்வு அட்டை","இதுவரை சேமிப்பு","நாட்கள் முடிந்தன","📱 முகப்புத் திரை விட்ஜெட்","முகப்புத் திரையை அழுத்திப் பிடிக்கவும் → விட்ஜெட்கள் → 365 Saving. செயலியை விட்டு வெளியேறும்போது புதுப்பிக்கப்படும்.","அனிமேஷன்களைக் குறை","✅ முடிந்தது ₹{n}","நான் 365 நாள் சேமிப்பு சவால் 2027 இல் {n} சேமித்தேன்! 💪","முடிக்க இயலவில்லை. மீண்டும் முயற்சிக்கவும்."],
+te:["🔔 నోటిఫికేషన్ సెటప్","రిమైండర్ సమయం","🔔 రిమైండర్: ఆన్ (ఆఫ్ చేయడానికి తాకండి)","🔕 రిమైండర్: ఆఫ్ (ఆన్ చేయడానికి తాకండి)","నోటిఫికేషన్లకు అనుమతి ఉంది","అలారం & రిమైండర్ అనుమతి ఉంది","బ్యాటరీని 'Unrestricted' చేయండి (చేతితో చేయాలి)","అనుమతించు","సెట్టింగ్స్ తెరవండి","🔄 మళ్ళీ చూడండి","{n} రిమైండర్లు సెట్ చేయబడ్డాయి, తదుపరిది: {d}","ఇంకా రిమైండర్లు సెట్ చేయలేదు","మీ ఫోన్ కోసం దశలు ({b})","↩ వెనక్కి తీసుకో","ఈ జోడింపును వెనక్కి తీసుకోవాలా? మొత్తం రిజర్వ్‌లోనే ఉంటుంది, తర్వాత మళ్ళీ జోడించవచ్చు.","💾 బ్యాకప్ & రీస్టోర్","బ్యాకప్ సేవ్ చేయి","బ్యాకప్ రీస్టోర్ చేయి","చివరి బ్యాకప్: {d}","ఇంకా బ్యాకప్ తీసుకోలేదు. దయచేసి తీసుకోండి.","⚠️ చివరి బ్యాకప్ 30 రోజులకంటే పాతది","ప్రస్తుత డేటా మొత్తాన్ని ఈ బ్యాకప్‌తో మార్చాలా?","ఇది సరైన బ్యాకప్ ఫైల్ కాదు","బ్యాకప్ రీస్టోర్ అయింది ✅","📤 ఎగుమతి & షేర్","📄 CSV","📕 PDF","🖼 షేర్ కార్డ్","ఇప్పటివరకు పొదుపు","రోజులు పూర్తి","📱 హోమ్ స్క్రీన్ విడ్జెట్","హోమ్ స్క్రీన్‌ను నొక్కి పట్టండి → విడ్జెట్లు → 365 Saving. యాప్ నుండి బయటకు రాగానే అప్‌డేట్ అవుతుంది.","యానిమేషన్లు తగ్గించు","✅ పూర్తైంది ₹{n}","నేను 365 రోజుల పొదుపు ఛాలెంజ్ 2027లో {n} పొదుపు చేశాను! 💪","పూర్తి చేయలేకపోయాను. మళ్ళీ ప్రయత్నించండి."],
+pa:["🔔 ਨੋਟੀਫਿਕੇਸ਼ਨ ਸੈੱਟਅੱਪ","ਰਿਮਾਈਂਡਰ ਦਾ ਸਮਾਂ","🔔 ਰਿਮਾਈਂਡਰ: ਚਾਲੂ (ਬੰਦ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ)","🔕 ਰਿਮਾਈਂਡਰ: ਬੰਦ (ਚਾਲੂ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ)","ਨੋਟੀਫਿਕੇਸ਼ਨ ਦੀ ਇਜਾਜ਼ਤ ਹੈ","ਅਲਾਰਮ ਅਤੇ ਰਿਮਾਈਂਡਰ ਦੀ ਇਜਾਜ਼ਤ ਹੈ","ਬੈਟਰੀ 'Unrestricted' ਕਰੋ (ਹੱਥੀਂ ਕਰਨਾ ਪਵੇਗਾ)","ਇਜਾਜ਼ਤ ਦਿਓ","ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ","🔄 ਦੁਬਾਰਾ ਜਾਂਚੋ","{n} ਰਿਮਾਈਂਡਰ ਸੈੱਟ ਹਨ, ਅਗਲਾ: {d}","ਹਾਲੇ ਕੋਈ ਰਿਮਾਈਂਡਰ ਸੈੱਟ ਨਹੀਂ","ਤੁਹਾਡੇ ਫ਼ੋਨ ਲਈ ਕਦਮ ({b})","↩ ਵਾਪਸ ਲਓ","ਇਹ ਜੋੜਨਾ ਵਾਪਸ ਲੈਣਾ ਹੈ? ਰਕਮ ਸੁਰੱਖਿਅਤ ਰਹੇਗੀ, ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਜੋੜ ਸਕਦੇ ਹੋ।","💾 ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ","ਬੈਕਅੱਪ ਸੇਵ ਕਰੋ","ਬੈਕਅੱਪ ਰੀਸਟੋਰ ਕਰੋ","ਆਖ਼ਰੀ ਬੈਕਅੱਪ: {d}","ਹਾਲੇ ਤੱਕ ਬੈਕਅੱਪ ਨਹੀਂ ਲਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਲਓ।","⚠️ ਆਖ਼ਰੀ ਬੈਕਅੱਪ 30 ਦਿਨਾਂ ਤੋਂ ਪੁਰਾਣਾ ਹੈ","ਮੌਜੂਦਾ ਸਾਰਾ ਡੇਟਾ ਇਸ ਬੈਕਅੱਪ ਨਾਲ ਬਦਲਣਾ ਹੈ?","ਇਹ ਸਹੀ ਬੈਕਅੱਪ ਫ਼ਾਈਲ ਨਹੀਂ ਹੈ","ਬੈਕਅੱਪ ਰੀਸਟੋਰ ਹੋ ਗਿਆ ✅","📤 ਐਕਸਪੋਰਟ ਅਤੇ ਸਾਂਝਾ ਕਰੋ","📄 CSV","📕 PDF","🖼 ਸ਼ੇਅਰ ਕਾਰਡ","ਹੁਣ ਤੱਕ ਜਮ੍ਹਾਂ","ਦਿਨ ਪੂਰੇ","📱 ਹੋਮ-ਸਕ੍ਰੀਨ ਵਿਜੇਟ","ਹੋਮ ਸਕ੍ਰੀਨ ਨੂੰ ਦਬਾ ਕੇ ਰੱਖੋ → ਵਿਜੇਟ → 365 Saving। ਐਪ ਤੋਂ ਬਾਹਰ ਆਉਂਦੇ ਹੀ ਅੱਪਡੇਟ ਹੁੰਦਾ ਹੈ।","ਐਨੀਮੇਸ਼ਨ ਘਟਾਓ","✅ ਹੋ ਗਿਆ ₹{n}","ਮੈਂ 365 ਦਿਨ ਬੱਚਤ ਚੈਲੰਜ 2027 ਵਿੱਚ {n} ਜਮ੍ਹਾਂ ਕੀਤੇ! 💪","ਪੂਰਾ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"]
+};
+const EX3K="nsetup rtime r_on r_off n_allow n_alarm n_batt b_allow b_open b_check n_pend n_none n_phone undo c_undo bk_t bk_save bk_load bk_last bk_never bk_due c_restore a_bad a_rest ex_t ex_csv ex_pdf ex_img sc_saved sc_days wdg_t wdg_h calm w_done sh_txt a_fail".split(" ");
+for(const l in EX3)T[l].push(...EX3[l]);K.push(...EX3K);
+const EX4={
+en:["Lunar festival dates may differ by a day.","turn Autostart ON and set Battery saver to 'No restrictions'.","allow background activity and auto-launch.","choose Allow; then iManager > App manager > Autostart ON.","choose Unrestricted; also add the app to 'Never sleeping apps' (Settings > Battery > Background usage limits).","choose Unrestricted.","🔒 App lock","Turn on app lock","Turn off app lock","Change PIN","Fingerprint / face unlock","Enter your PIN","Choose a new 4-digit PIN","Enter the PIN again","PINs did not match. Try again.","Wrong PIN","Too many tries. Wait {n} seconds.","Forgot PIN?","This will ERASE all data on this phone. You can restore a backup file afterwards. Continue?","Enter your current PIN","Asks for a PIN when the app opens. The widget and notifications hide amounts.","Unlock 365 Saving","App lock is ON ✅","App lock turned off","🔒 App lock: ON","🔓 App lock: OFF","Add reminder time (flipped but not added)","➕ Add pending","You flipped today's card. Put the amount aside and press Add.","⚠️ Advanced (test date, year, reset)","Test date is ON: {d} (tap to switch off)","Challenge year","Changing the year erases the current record. Take a backup first. Continue?","Festival names are included for 2027; other years show only fixed-date holidays."],
+hi:["चाँद पर आधारित त्योहारों की तारीख़ एक दिन आगे-पीछे हो सकती है।","Autostart चालू करें और Battery saver को 'No restrictions' पर रखें।","बैकग्राउंड एक्टिविटी और ऑटो-लॉन्च की अनुमति दें।","Allow चुनें; फिर iManager > App manager > Autostart चालू करें।","Unrestricted चुनें; ऐप को 'Never sleeping apps' में भी जोड़ें (Settings > Battery > Background usage limits)।","Unrestricted चुनें।","🔒 ऐप लॉक","ऐप लॉक चालू करें","ऐप लॉक बंद करें","PIN बदलें","फिंगरप्रिंट / फेस अनलॉक","अपना PIN डालें","नया 4 अंकों का PIN चुनें","PIN फिर से डालें","PIN मेल नहीं खाए। फिर कोशिश करें।","गलत PIN","बहुत ज़्यादा कोशिशें। {n} सेकंड रुकें।","PIN भूल गए?","इससे इस फोन का सारा डेटा मिट जाएगा। बाद में बैकअप फ़ाइल से रिस्टोर कर सकते हैं। आगे बढ़ें?","अपना मौजूदा PIN डालें","ऐप खुलने पर PIN माँगता है। विजेट और नोटिफ़िकेशन में रकम छुपी रहती है।","365 Saving अनलॉक करें","ऐप लॉक चालू है ✅","ऐप लॉक बंद हो गया","🔒 ऐप लॉक: चालू","🔓 ऐप लॉक: बंद","Add रिमाइंडर का समय (फ्लिप किया पर जोड़ा नहीं)","➕ जोड़ना बाकी","आज आपने कार्ड फ्लिप किया है। रकम अलग रखें और जोड़ें दबाएँ।","⚠️ एडवांस्ड (टेस्ट तारीख़, साल, रीसेट)","टेस्ट तारीख़ चालू है: {d} (बंद करने के लिए टैप करें)","चैलेंज का साल","साल बदलने से मौजूदा रिकॉर्ड मिट जाएगा। पहले बैकअप ले लें। आगे बढ़ें?","त्योहारों के नाम 2027 के लिए हैं; दूसरे सालों में सिर्फ़ तय तारीख़ वाली छुट्टियाँ दिखती हैं।"],
+hl:["Chaand wale tyoharon ki date ek din aage-peeche ho sakti hai.","Autostart ON karo aur Battery saver ko 'No restrictions' rakho.","Background activity aur auto-launch allow karo.","Allow chuno; phir iManager > App manager > Autostart ON karo.","Unrestricted chuno; app ko 'Never sleeping apps' me bhi jodo (Settings > Battery > Background usage limits).","Unrestricted chuno.","🔒 App lock","App lock ON karo","App lock OFF karo","PIN badlo","Fingerprint / face unlock","Apna PIN daalo","Naya 4 digit PIN chuno","PIN dobara daalo","PIN match nahi hua. Dobara try karo.","Galat PIN","Bahut zyada try. {n} second ruko.","PIN bhool gaye?","Isse is phone ka SARA data mit jayega. Baad me backup file se restore kar sakte ho. Aage badhu?","Apna abhi ka PIN daalo","App khulte hi PIN maangta hai. Widget aur notification me amount chhupa rehta hai.","365 Saving unlock karo","App lock ON hai ✅","App lock band ho gaya","🔒 App lock: ON","🔓 App lock: OFF","Add reminder ka time (flip kiya par add nahi)","➕ Add baaki hai","Aaj aapne card flip kiya hai. Amount alag rakho aur Add dabao.","⚠️ Advanced (test date, saal, reset)","Test date ON hai: {d} (band karne ke liye tap karo)","Challenge ka saal","Saal badalne se abhi ka record mit jayega. Pehle backup le lo. Aage badhu?","Festival ke naam 2027 ke liye hain; doosre saalon me sirf fixed date wali chhuttiyan dikhti hain."],
+or:["ଚନ୍ଦ୍ର ଆଧାରିତ ପର୍ବର ତାରିଖ ଗୋଟିଏ ଦିନ ଆଗପଛ ହୋଇପାରେ।","Autostart ଚାଲୁ କରନ୍ତୁ ଏବଂ Battery saver କୁ 'No restrictions' ରଖନ୍ତୁ।","ବ୍ୟାକଗ୍ରାଉଣ୍ଡ ଗତିବିଧି ଓ ଅଟୋ-ଲଞ୍ଚକୁ ଅନୁମତି ଦିଅନ୍ତୁ।","Allow ବାଛନ୍ତୁ; ତା'ପରେ iManager > App manager > Autostart ଚାଲୁ କରନ୍ତୁ।","Unrestricted ବାଛନ୍ତୁ; ଆପ୍‌କୁ 'Never sleeping apps' ରେ ମଧ୍ୟ ଯୋଡନ୍ତୁ (Settings > Battery > Background usage limits)।","Unrestricted ବାଛନ୍ତୁ।","🔒 ଆପ୍ ଲକ୍","ଆପ୍ ଲକ୍ ଚାଲୁ କରନ୍ତୁ","ଆପ୍ ଲକ୍ ବନ୍ଦ କରନ୍ତୁ","PIN ବଦଳାନ୍ତୁ","ଫିଙ୍ଗରପ୍ରିଣ୍ଟ / ଫେସ୍ ଅନଲକ୍","ଆପଣଙ୍କ PIN ଦିଅନ୍ତୁ","ନୂଆ 4 ଅଙ୍କର PIN ବାଛନ୍ତୁ","PIN ପୁଣି ଦିଅନ୍ତୁ","PIN ମେଳ ଖାଉନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।","ଭୁଲ PIN","ବହୁତ ଥର ଚେଷ୍ଟା ହେଲା। {n} ସେକେଣ୍ଡ ଅପେକ୍ଷା କରନ୍ତୁ।","PIN ଭୁଲିଗଲେ?","ଏହା ଫୋନ୍‌ର ସମସ୍ତ ଡାଟା ମାଜିଦେବ। ପରେ ବ୍ୟାକଅପ୍ ଫାଇଲ୍‌ରୁ ରିଷ୍ଟୋର୍ କରିପାରିବେ। ଆଗକୁ ବଢ଼ିବେ?","ଆପଣଙ୍କ ବର୍ତ୍ତମାନର PIN ଦିଅନ୍ତୁ","ଆପ୍ ଖୋଲିଲେ PIN ମାଗେ। ୱିଜେଟ୍ ଓ ନୋଟିଫିକେସନ୍‌ରେ ଟଙ୍କା ଲୁଚି ରହେ।","365 Saving ଅନଲକ୍ କରନ୍ତୁ","ଆପ୍ ଲକ୍ ଚାଲୁ ଅଛି ✅","ଆପ୍ ଲକ୍ ବନ୍ଦ ହେଲା","🔒 ଆପ୍ ଲକ୍: ଚାଲୁ","🔓 ଆପ୍ ଲକ୍: ବନ୍ଦ","Add ରିମାଇଣ୍ଡର୍ ସମୟ (ଫ୍ଲିପ୍ ହୋଇଛି, ଯୋଡ଼ାଯାଇନାହିଁ)","➕ ଯୋଡ଼ିବା ବାକି","ଆଜି ଆପଣ କାର୍ଡ ଫ୍ଲିପ୍ କରିଛନ୍ତି। ଟଙ୍କା ଅଲଗା ରଖନ୍ତୁ ଏବଂ ଯୋଡନ୍ତୁ ଦବାନ୍ତୁ।","⚠️ ଉନ୍ନତ (ଟେଷ୍ଟ ତାରିଖ, ବର୍ଷ, ରିସେଟ୍)","ଟେଷ୍ଟ ତାରିଖ ଚାଲୁ ଅଛି: {d} (ବନ୍ଦ କରିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ)","ଚ୍ୟାଲେଞ୍ଜ ବର୍ଷ","ବର୍ଷ ବଦଳାଇଲେ ବର୍ତ୍ତମାନର ରେକର୍ଡ ମାଜିଯିବ। ପ୍ରଥମେ ବ୍ୟାକଅପ୍ ନିଅନ୍ତୁ। ଆଗକୁ ବଢ଼ିବେ?","ପର୍ବର ନାମ 2027 ପାଇଁ ଅଛି; ଅନ୍ୟ ବର୍ଷରେ କେବଳ ନିର୍ଦ୍ଦିଷ୍ଟ ତାରିଖର ଛୁଟି ଦେଖାଯାଏ।"],
+bn:["চাঁদ-ভিত্তিক উৎসবের তারিখ একদিন এদিক-ওদিক হতে পারে।","Autostart চালু করুন এবং Battery saver 'No restrictions' রাখুন।","ব্যাকগ্রাউন্ড অ্যাক্টিভিটি ও অটো-লঞ্চের অনুমতি দিন।","Allow বাছুন; তারপর iManager > App manager > Autostart চালু করুন।","Unrestricted বাছুন; অ্যাপটি 'Never sleeping apps'-এও যোগ করুন (Settings > Battery > Background usage limits)।","Unrestricted বাছুন।","🔒 অ্যাপ লক","অ্যাপ লক চালু করুন","অ্যাপ লক বন্ধ করুন","PIN বদলান","ফিঙ্গারপ্রিন্ট / ফেস আনলক","আপনার PIN দিন","নতুন 4 সংখ্যার PIN বাছুন","PIN আবার দিন","PIN মেলেনি। আবার চেষ্টা করুন।","ভুল PIN","অনেকবার চেষ্টা হয়েছে। {n} সেকেন্ড অপেক্ষা করুন।","PIN ভুলে গেছেন?","এতে এই ফোনের সব ডেটা মুছে যাবে। পরে ব্যাকআপ ফাইল থেকে রিস্টোর করতে পারবেন। এগিয়ে যাবেন?","আপনার বর্তমান PIN দিন","অ্যাপ খুললে PIN চায়। উইজেট ও নোটিফিকেশনে টাকার অঙ্ক লুকানো থাকে।","365 Saving আনলক করুন","অ্যাপ লক চালু ✅","অ্যাপ লক বন্ধ হয়েছে","🔒 অ্যাপ লক: চালু","🔓 অ্যাপ লক: বন্ধ","Add রিমাইন্ডারের সময় (ফ্লিপ হয়েছে, যোগ হয়নি)","➕ যোগ করা বাকি","আজ আপনি কার্ড ফ্লিপ করেছেন। টাকা আলাদা রাখুন এবং যোগ করুন চাপুন।","⚠️ অ্যাডভান্সড (টেস্ট তারিখ, বছর, রিসেট)","টেস্ট তারিখ চালু: {d} (বন্ধ করতে ট্যাপ করুন)","চ্যালেঞ্জের বছর","বছর বদলালে বর্তমান রেকর্ড মুছে যাবে। আগে ব্যাকআপ নিন। এগিয়ে যাবেন?","উৎসবের নাম 2027-এর জন্য আছে; অন্য বছরে শুধু নির্দিষ্ট তারিখের ছুটি দেখায়।"],
+ta:["சந்திரனை அடிப்படையாகக் கொண்ட பண்டிகை தேதிகள் ஒரு நாள் மாறலாம்.","Autostart ஐ இயக்கி, Battery saver ஐ 'No restrictions' ஆக வைக்கவும்.","பின்னணி செயல்பாடு மற்றும் தானியங்கி தொடக்கத்தை அனுமதிக்கவும்.","Allow தேர்வு செய்யவும்; பின்னர் iManager > App manager > Autostart ஐ இயக்கவும்.","Unrestricted தேர்வு செய்யவும்; செயலியை 'Never sleeping apps' இலும் சேர்க்கவும் (Settings > Battery > Background usage limits).","Unrestricted தேர்வு செய்யவும்.","🔒 செயலி பூட்டு","செயலி பூட்டை இயக்கு","செயலி பூட்டை நிறுத்து","PIN மாற்று","கைரேகை / முக அன்லாக்","உங்கள் PIN ஐ உள்ளிடவும்","புதிய 4 இலக்க PIN ஐ தேர்வு செய்யவும்","PIN ஐ மீண்டும் உள்ளிடவும்","PIN பொருந்தவில்லை. மீண்டும் முயற்சிக்கவும்.","தவறான PIN","அதிக முயற்சிகள். {n} வினாடி காத்திருக்கவும்.","PIN மறந்துவிட்டதா?","இது இந்த போனில் உள்ள எல்லா தரவையும் அழிக்கும். பின்னர் காப்புப்பிரதி கோப்பிலிருந்து மீட்டெடுக்கலாம். தொடரவா?","உங்கள் தற்போதைய PIN ஐ உள்ளிடவும்","செயலி திறக்கும்போது PIN கேட்கும். விட்ஜெட்டிலும் அறிவிப்புகளிலும் தொகை மறைக்கப்படும்.","365 Saving ஐ திற","செயலி பூட்டு இயக்கத்தில் ✅","செயலி பூட்டு நிறுத்தப்பட்டது","🔒 செயலி பூட்டு: இயக்கம்","🔓 செயலி பூட்டு: நிறுத்தம்","Add நினைவூட்டல் நேரம் (ஃபிளிப் செய்து சேர்க்கவில்லை)","➕ சேர்க்க வேண்டும்","இன்று நீங்கள் கார்டை ஃபிளிப் செய்தீர்கள். தொகையை ஒதுக்கி சேர் அழுத்தவும்.","⚠️ மேம்பட்டவை (சோதனை தேதி, ஆண்டு, ரீசெட்)","சோதனை தேதி இயக்கத்தில்: {d} (நிறுத்த தட்டவும்)","சவால் ஆண்டு","ஆண்டை மாற்றினால் தற்போதைய பதிவு அழியும். முதலில் காப்புப்பிரதி எடுக்கவும். தொடரவா?","பண்டிகை பெயர்கள் 2027 க்கு உள்ளன; மற்ற ஆண்டுகளில் நிலையான தேதி விடுமுறைகள் மட்டும் தெரியும்."],
+te:["చంద్రుని ఆధారిత పండుగ తేదీలు ఒక రోజు తేడా ఉండవచ్చు.","Autostart ఆన్ చేసి, Battery saver ను 'No restrictions' గా ఉంచండి.","బ్యాక్‌గ్రౌండ్ యాక్టివిటీ మరియు ఆటో-లాంచ్‌ను అనుమతించండి.","Allow ఎంచుకోండి; తర్వాత iManager > App manager > Autostart ఆన్ చేయండి.","Unrestricted ఎంచుకోండి; యాప్‌ను 'Never sleeping apps' లో కూడా జోడించండి (Settings > Battery > Background usage limits).","Unrestricted ఎంచుకోండి.","🔒 యాప్ లాక్","యాప్ లాక్ ఆన్ చేయండి","యాప్ లాక్ ఆఫ్ చేయండి","PIN మార్చండి","ఫింగర్‌ప్రింట్ / ఫేస్ అన్‌లాక్","మీ PIN నమోదు చేయండి","కొత్త 4 అంకెల PIN ఎంచుకోండి","PIN మళ్ళీ నమోదు చేయండి","PIN సరిపోలలేదు. మళ్ళీ ప్రయత్నించండి.","తప్పు PIN","చాలా ప్రయత్నాలు. {n} సెకన్లు ఆగండి.","PIN మర్చిపోయారా?","ఇది ఈ ఫోన్‌లోని మొత్తం డేటాను తొలగిస్తుంది. తర్వాత బ్యాకప్ ఫైల్ నుండి రీస్టోర్ చేయవచ్చు. కొనసాగాలా?","మీ ప్రస్తుత PIN నమోదు చేయండి","యాప్ తెరిచినప్పుడు PIN అడుగుతుంది. విడ్జెట్ మరియు నోటిఫికేషన్లలో మొత్తం దాచబడుతుంది.","365 Saving అన్‌లాక్ చేయండి","యాప్ లాక్ ఆన్ లో ఉంది ✅","యాప్ లాక్ ఆఫ్ చేయబడింది","🔒 యాప్ లాక్: ఆన్","🔓 యాప్ లాక్: ఆఫ్","Add రిమైండర్ సమయం (ఫ్లిప్ చేసి జోడించలేదు)","➕ జోడించాలి","ఈ రోజు మీరు కార్డ్ ఫ్లిప్ చేశారు. మొత్తాన్ని పక్కన పెట్టి జోడించు నొక్కండి.","⚠️ అడ్వాన్స్‌డ్ (టెస్ట్ తేదీ, సంవత్సరం, రీసెట్)","టెస్ట్ తేదీ ఆన్ లో ఉంది: {d} (ఆఫ్ చేయడానికి తాకండి)","ఛాలెంజ్ సంవత్సరం","సంవత్సరం మార్చితే ప్రస్తుత రికార్డు తొలగిపోతుంది. ముందుగా బ్యాకప్ తీసుకోండి. కొనసాగాలా?","పండుగల పేర్లు 2027 కోసం ఉన్నాయి; ఇతర సంవత్సరాల్లో స్థిర తేదీల సెలవులు మాత్రమే కనిపిస్తాయి."],
+pa:["ਚੰਦਰਮਾ ਅਧਾਰਿਤ ਤਿਉਹਾਰਾਂ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਇੱਕ ਦਿਨ ਅੱਗੇ-ਪਿੱਛੇ ਹੋ ਸਕਦੀਆਂ ਹਨ।","Autostart ਚਾਲੂ ਕਰੋ ਅਤੇ Battery saver ਨੂੰ 'No restrictions' ਰੱਖੋ।","ਬੈਕਗ੍ਰਾਊਂਡ ਗਤੀਵਿਧੀ ਅਤੇ ਆਟੋ-ਲਾਂਚ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।","Allow ਚੁਣੋ; ਫਿਰ iManager > App manager > Autostart ਚਾਲੂ ਕਰੋ।","Unrestricted ਚੁਣੋ; ਐਪ ਨੂੰ 'Never sleeping apps' ਵਿੱਚ ਵੀ ਜੋੜੋ (Settings > Battery > Background usage limits)।","Unrestricted ਚੁਣੋ।","🔒 ਐਪ ਲਾਕ","ਐਪ ਲਾਕ ਚਾਲੂ ਕਰੋ","ਐਪ ਲਾਕ ਬੰਦ ਕਰੋ","PIN ਬਦਲੋ","ਫਿੰਗਰਪ੍ਰਿੰਟ / ਫੇਸ ਅਨਲਾਕ","ਆਪਣਾ PIN ਦਿਓ","ਨਵਾਂ 4 ਅੰਕਾਂ ਦਾ PIN ਚੁਣੋ","PIN ਦੁਬਾਰਾ ਦਿਓ","PIN ਮੇਲ ਨਹੀਂ ਖਾਂਦੇ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।","ਗਲਤ PIN","ਬਹੁਤ ਵਾਰ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ। {n} ਸਕਿੰਟ ਉਡੀਕ ਕਰੋ।","PIN ਭੁੱਲ ਗਏ?","ਇਸ ਨਾਲ ਇਸ ਫ਼ੋਨ ਦਾ ਸਾਰਾ ਡੇਟਾ ਮਿਟ ਜਾਵੇਗਾ। ਬਾਅਦ ਵਿੱਚ ਬੈਕਅੱਪ ਫ਼ਾਈਲ ਤੋਂ ਰੀਸਟੋਰ ਕਰ ਸਕਦੇ ਹੋ। ਅੱਗੇ ਵਧਣਾ ਹੈ?","ਆਪਣਾ ਮੌਜੂਦਾ PIN ਦਿਓ","ਐਪ ਖੁੱਲ੍ਹਣ ਤੇ PIN ਮੰਗਦਾ ਹੈ। ਵਿਜੇਟ ਅਤੇ ਨੋਟੀਫਿਕੇਸ਼ਨ ਵਿੱਚ ਰਕਮ ਲੁਕੀ ਰਹਿੰਦੀ ਹੈ।","365 Saving ਅਨਲਾਕ ਕਰੋ","ਐਪ ਲਾਕ ਚਾਲੂ ਹੈ ✅","ਐਪ ਲਾਕ ਬੰਦ ਹੋ ਗਿਆ","🔒 ਐਪ ਲਾਕ: ਚਾਲੂ","🔓 ਐਪ ਲਾਕ: ਬੰਦ","Add ਰਿਮਾਈਂਡਰ ਦਾ ਸਮਾਂ (ਫਲਿੱਪ ਕੀਤਾ, ਜੋੜਿਆ ਨਹੀਂ)","➕ ਜੋੜਨਾ ਬਾਕੀ","ਅੱਜ ਤੁਸੀਂ ਕਾਰਡ ਫਲਿੱਪ ਕੀਤਾ ਹੈ। ਰਕਮ ਵੱਖ ਰੱਖੋ ਅਤੇ ਜੋੜੋ ਦਬਾਓ।","⚠️ ਐਡਵਾਂਸਡ (ਟੈਸਟ ਤਾਰੀਖ਼, ਸਾਲ, ਰੀਸੈੱਟ)","ਟੈਸਟ ਤਾਰੀਖ਼ ਚਾਲੂ ਹੈ: {d} (ਬੰਦ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ)","ਚੈਲੰਜ ਦਾ ਸਾਲ","ਸਾਲ ਬਦਲਣ ਨਾਲ ਮੌਜੂਦਾ ਰਿਕਾਰਡ ਮਿਟ ਜਾਵੇਗਾ। ਪਹਿਲਾਂ ਬੈਕਅੱਪ ਲਓ। ਅੱਗੇ ਵਧਣਾ ਹੈ?","ਤਿਉਹਾਰਾਂ ਦੇ ਨਾਂ 2027 ਲਈ ਹਨ; ਹੋਰ ਸਾਲਾਂ ਵਿੱਚ ਸਿਰਫ਼ ਤੈਅ ਤਾਰੀਖ਼ ਵਾਲੀਆਂ ਛੁੱਟੀਆਂ ਦਿਖਦੀਆਂ ਹਨ।"]
+};
+const EX4K="hol_note ba_x ba_o ba_v ba_s ba_g lk_t lk_en lk_dis lk_chg lk_bio lk_enter lk_new lk_conf lk_mis lk_wrong lk_wait lk_forgot lk_fc lk_cur lk_hint lk_reason lk_done lk_offd lk_on lk_offs rtime2 n2_title n2_body adv tbanner yr yr_c yr_note".split(" ");
+for(const l in EX4)T[l].push(...EX4[l]);K.push(...EX4K);
+const HNAMES=["New Year's Day","Vivekananda Jayanti","Lohri","Makar Sankranti","Pongal","Guru Gobind Singh Jayanti","Thiruvalluvar Day","Netaji Jayanti","Shab-e-Barat","Republic Day","Ramadan begins","Vasant Panchami","Shivaji Jayanti","Guru Ravidas Jayanti","Maha Shivaratri","Eid al-Fitr","Holika Dahan","Holi","Maundy Thursday","Good Friday","Easter","Utkal Divas","Ugadi / Gudi Padwa","Ambedkar Jayanti","Odia & Tamil New Year","Baisakhi","Vishu","Poila Boishakh","Rama Navami","Bohag Bihu","Mahavir Jayanti","May Day","Bakrid","Buddha Purnima","Pahili Raja","Raja Sankranti","Muharram","Kabir Jayanti","Rath Yatra","Chehlum","Independence Day","Milad-un-Nabi","Raksha Bandhan","Janmashtami","Ganesh Chaturthi","Nuakhai","Onam","Navratri begins","Gandhi Jayanti","Maha Saptami","Durga Ashtami","Maha Navami","Dussehra","Kumar Purnima","Valmiki Jayanti","Karva Chauth","Dhanteras","Diwali","Govardhan Puja","Bhai Dooj","Sardar Patel Jayanti","Chhath Puja","Guru Nanak Jayanti","Kartik Purnima","Bali Jatra","St Francis Xavier","Hazrat Ali Birthday","Christmas Eve","Christmas"];
+const FN={
+hi:["नव वर्ष","विवेकानंद जयंती","लोहड़ी","मकर संक्रांति","पोंगल","गुरु गोबिंद सिंह जयंती","तिरुवल्लुवर दिवस","नेताजी जयंती","शब-ए-बरात","गणतंत्र दिवस","रमज़ान शुरू","वसंत पंचमी","शिवाजी जयंती","गुरु रविदास जयंती","महाशिवरात्रि","ईद-उल-फ़ितर","होलिका दहन","होली","मौंडी थर्सडे","गुड फ्राइडे","ईस्टर","उत्कल दिवस","उगादी / गुड़ी पड़वा","अंबेडकर जयंती","ओड़िया व तमिल नववर्ष","बैसाखी","विषु","पोइला बैशाख","रामनवमी","बोहाग बिहू","महावीर जयंती","मई दिवस","बकरीद","बुद्ध पूर्णिमा","पहिली राजा","राजा संक्रांति","मुहर्रम","कबीर जयंती","रथ यात्रा","चेहल्लुम","स्वतंत्रता दिवस","ईद-ए-मिलाद","रक्षा बंधन","जन्माष्टमी","गणेश चतुर्थी","नुआखाई","ओणम","नवरात्रि शुरू","गांधी जयंती","महा सप्तमी","दुर्गा अष्टमी","महा नवमी","दशहरा","कुमार पूर्णिमा","वाल्मीकि जयंती","करवा चौथ","धनतेरस","दिवाली","गोवर्धन पूजा","भाई दूज","सरदार पटेल जयंती","छठ पूजा","गुरु नानक जयंती","कार्तिक पूर्णिमा","बाली यात्रा","सेंट फ्रांसिस ज़ेवियर","हज़रत अली जन्मदिन","क्रिसमस की पूर्व संध्या","क्रिसमस"],
+or:["ନୂଆ ବର୍ଷ","ବିବେକାନନ୍ଦ ଜୟନ୍ତୀ","ଲୋହରି","ମକର ସଂକ୍ରାନ୍ତି","ପୋଙ୍ଗଲ","ଗୁରୁ ଗୋବିନ୍ଦ ସିଂହ ଜୟନ୍ତୀ","ତିରୁବଳ୍ଳୁବର ଦିବସ","ନେତାଜୀ ଜୟନ୍ତୀ","ଶବ-ଏ-ବରାତ","ଗଣତନ୍ତ୍ର ଦିବସ","ରମଜାନ ଆରମ୍ଭ","ବସନ୍ତ ପଞ୍ଚମୀ","ଶିବାଜୀ ଜୟନ୍ତୀ","ଗୁରୁ ରବିଦାସ ଜୟନ୍ତୀ","ମହାଶିବରାତ୍ରି","ଇଦ-ଉଲ-ଫିତର","ହୋଲିକା ଦହନ","ହୋଲି","ମାଣ୍ଡି ଥର୍ସଡେ","ଗୁଡ୍ ଫ୍ରାଇଡେ","ଇଷ୍ଟର","ଉତ୍କଳ ଦିବସ","ଉଗାଦି / ଗୁଡ଼ି ପାଡ଼ୱା","ଆମ୍ବେଦକର ଜୟନ୍ତୀ","ଓଡ଼ିଆ ଓ ତାମିଲ ନୂଆ ବର୍ଷ","ବୈଶାଖୀ","ବିଷୁ","ପୋଇଲା ବୈଶାଖ","ରାମ ନବମୀ","ବୋହାଗ ବିହୁ","ମହାବୀର ଜୟନ୍ତୀ","ମେ ଦିବସ","ବକ୍ରିଦ","ବୁଦ୍ଧ ପୂର୍ଣ୍ଣିମା","ପହିଲି ରଜ","ରଜ ସଂକ୍ରାନ୍ତି","ମହରମ","କବୀର ଜୟନ୍ତୀ","ରଥଯାତ୍ରା","ଚେହଲୁମ","ସ୍ୱାଧୀନତା ଦିବସ","ଈଦ-ଏ-ମିଲାଦ","ରକ୍ଷା ବନ୍ଧନ","ଜନ୍ମାଷ୍ଟମୀ","ଗଣେଶ ଚତୁର୍ଥୀ","ନୂଆଖାଇ","ଓଣମ","ନବରାତ୍ରି ଆରମ୍ଭ","ଗାନ୍ଧୀ ଜୟନ୍ତୀ","ମହା ସପ୍ତମୀ","ଦୁର୍ଗା ଅଷ୍ଟମୀ","ମହା ନବମୀ","ଦଶହରା","କୁମାର ପୂର୍ଣ୍ଣିମା","ବାଲ୍ମୀକି ଜୟନ୍ତୀ","କରୱା ଚୌଥ","ଧନତେରସ","ଦୀପାବଳି","ଗୋବର୍ଦ୍ଧନ ପୂଜା","ଭାଇ ଦୂଜ","ସର୍ଦ୍ଦାର ପଟେଲ ଜୟନ୍ତୀ","ଛଠ ପୂଜା","ଗୁରୁ ନାନକ ଜୟନ୍ତୀ","କାର୍ତ୍ତିକ ପୂର୍ଣ୍ଣିମା","ବାଲିଯାତ୍ରା","ସେଣ୍ଟ ଫ୍ରାନ୍ସିସ ଜେଭିୟର","ହଜରତ ଅଲୀଙ୍କ ଜନ୍ମଦିନ","କ୍ରିସମାସ ଇଭ୍","କ୍ରିସମାସ"],
+bn:["নতুন বছরের দিন","বিবেকানন্দ জয়ন্তী","লোহরি","মকর সংক্রান্তি","পোঙ্গল","গুরু গোবিন্দ সিং জয়ন্তী","তিরুবল্লুবর দিবস","নেতাজি জয়ন্তী","শব-ই-বরাত","প্রজাতন্ত্র দিবস","রমজান শুরু","বসন্ত পঞ্চমী","শিবাজি জয়ন্তী","গুরু রবিদাস জয়ন্তী","মহাশিবরাত্রি","ঈদ-উল-ফিতর","হোলিকা দহন","হোলি","মান্ডি থার্সডে","গুড ফ্রাইডে","ইস্টার","উৎকল দিবস","উগাদি / গুড়ি পাড়ওয়া","আম্বেদকর জয়ন্তী","ওড়িয়া ও তামিল নববর্ষ","বৈশাখী","বিষু","পয়লা বৈশাখ","রামনবমী","বোহাগ বিহু","মহাবীর জয়ন্তী","মে দিবস","বকরি ঈদ","বুদ্ধ পূর্ণিমা","পহিলি রাজা","রাজ সংক্রান্তি","মহরম","কবীর জয়ন্তী","রথযাত্রা","চেহলাম","স্বাধীনতা দিবস","ঈদ-ই-মিলাদুন্নবী","রাখি বন্ধন","জন্মাষ্টমী","গণেশ চতুর্থী","নুয়াখাই","ওনাম","নবরাত্রি শুরু","গান্ধী জয়ন্তী","মহাসপ্তমী","মহাষ্টমী","মহানবমী","বিজয়া দশমী","কুমার পূর্ণিমা","বাল্মীকি জয়ন্তী","করওয়া চৌথ","ধনতেরাস","দীপাবলি","গোবর্ধন পূজা","ভাই দুজ","সর্দার প্যাটেল জয়ন্তী","ছট পূজা","গুরু নানক জয়ন্তী","কার্তিক পূর্ণিমা","বালি যাত্রা","সেন্ট ফ্রান্সিস জেভিয়ার","হজরত আলীর জন্মদিন","বড়দিনের আগের সন্ধ্যা","বড়দিন"],
+ta:["ஆங்கிலப் புத்தாண்டு","விவேகானந்தர் ஜெயந்தி","லோஹ்ரி","மகர சங்கராந்தி","பொங்கல்","குரு கோவிந்த் சிங் ஜெயந்தி","திருவள்ளுவர் தினம்","நேதாஜி ஜெயந்தி","ஷப்-இ-பராத்","குடியரசு தினம்","ரமலான் தொடக்கம்","வசந்த பஞ்சமி","சிவாஜி ஜெயந்தி","குரு ரவிதாஸ் ஜெயந்தி","மகா சிவராத்திரி","ஈத்-உல்-பித்ர்","ஹோலிகா தஹன்","ஹோலி","புனித வியாழன்","புனித வெள்ளி","ஈஸ்டர்","உத்கல் தினம்","உகாதி / குடி பட்வா","அம்பேத்கர் ஜெயந்தி","ஒடியா & தமிழ் புத்தாண்டு","பைசாகி","விஷு","பொய்லா பைசாக்","ராம நவமி","போஹாக் பிஹு","மகாவீர் ஜெயந்தி","மே தினம்","பக்ரீத்","புத்த பூர்ணிமா","பஹிலி ராஜா","ராஜா சங்கராந்தி","முஹர்ரம்","கபீர் ஜெயந்தி","ரத யாத்திரை","செஹ்லம்","சுதந்திர தினம்","மிலாது நபி","ரக்ஷா பந்தன்","கிருஷ்ண ஜெயந்தி","விநாயகர் சதுர்த்தி","நுவாகாய்","ஓணம்","நவராத்திரி தொடக்கம்","காந்தி ஜெயந்தி","மகா சப்தமி","துர்கா அஷ்டமி","மகா நவமி","விஜயதசமி","குமார் பூர்ணிமா","வால்மீகி ஜெயந்தி","கர்வா சௌத்","தனதேரஸ்","தீபாவளி","கோவர்தன பூஜை","பாய் தூஜ்","சர்தார் படேல் ஜெயந்தி","சத் பூஜை","குரு நானக் ஜெயந்தி","கார்த்திகை பூர்ணிமா","பாலி யாத்திரை","புனித பிரான்சிஸ் சேவியர்","ஹஸ்ரத் அலி பிறந்தநாள்","கிறிஸ்துமஸ் ஈவ்","கிறிஸ்துமஸ்"],
+te:["నూతన సంవత్సరం","వివేకానంద జయంతి","లోహ్రి","మకర సంక్రాంతి","పొంగల్","గురు గోవింద్ సింగ్ జయంతి","తిరువళ్ళువర్ దినోత్సవం","నేతాజీ జయంతి","షబ్-ఎ-బరాత్","గణతంత్ర దినోత్సవం","రంజాన్ ప్రారంభం","వసంత పంచమి","శివాజీ జయంతి","గురు రవిదాస్ జయంతి","మహాశివరాత్రి","ఈద్-ఉల్-ఫితర్","హోలికా దహనం","హోలీ","మాండీ గురువారం","గుడ్ ఫ్రైడే","ఈస్టర్","ఉత్కల్ దివస్","ఉగాది / గుడి పడ్వా","అంబేద్కర్ జయంతి","ఒడియా & తమిళ నూతన సంవత్సరం","వైశాఖి","విషు","పొయిలా బైశాఖ్","శ్రీరామ నవమి","బోహాగ్ బిహు","మహావీర్ జయంతి","మే దినోత్సవం","బక్రీద్","బుద్ధ పూర్ణిమ","పహిలి రాజా","రాజా సంక్రాంతి","మొహర్రం","కబీర్ జయంతి","రథయాత్ర","చెహ్లం","స్వాతంత్ర్య దినోత్సవం","మిలాద్-ఉన్-నబీ","రాఖీ పౌర్ణమి","కృష్ణాష్టమి","వినాయక చవితి","నువాఖాయ్","ఓనం","నవరాత్రులు ప్రారంభం","గాంధీ జయంతి","మహా సప్తమి","దుర్గాష్టమి","మహా నవమి","విజయదశమి","కుమార్ పూర్ణిమ","వాల్మీకి జయంతి","కర్వా చౌత్","ధన్‌తేరస్","దీపావళి","గోవర్ధన పూజ","భాయ్ దూజ్","సర్దార్ పటేల్ జయంతి","ఛత్ పూజ","గురునానక్ జయంతి","కార్తీక పౌర్ణమి","బలి యాత్ర","సెయింట్ ఫ్రాన్సిస్ జేవియర్","హజ్రత్ అలీ జన్మదినం","క్రిస్మస్ ఈవ్","క్రిస్మస్"],
+pa:["ਨਵਾਂ ਸਾਲ","ਵਿਵੇਕਾਨੰਦ ਜਯੰਤੀ","ਲੋਹੜੀ","ਮਕਰ ਸੰਕ੍ਰਾਂਤੀ","ਪੋਂਗਲ","ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜਯੰਤੀ","ਥਿਰੁਵੱਲੂਵਰ ਦਿਵਸ","ਨੇਤਾਜੀ ਜਯੰਤੀ","ਸ਼ਬ-ਏ-ਬਰਾਤ","ਗਣਤੰਤਰ ਦਿਵਸ","ਰਮਜ਼ਾਨ ਸ਼ੁਰੂ","ਬਸੰਤ ਪੰਚਮੀ","ਸ਼ਿਵਾਜੀ ਜਯੰਤੀ","ਗੁਰੂ ਰਵਿਦਾਸ ਜਯੰਤੀ","ਮਹਾਂ ਸ਼ਿਵਰਾਤਰੀ","ਈਦ-ਉਲ-ਫ਼ਿਤਰ","ਹੋਲਿਕਾ ਦਹਨ","ਹੋਲੀ","ਮੌਂਡੀ ਵੀਰਵਾਰ","ਗੁੱਡ ਫਰਾਈਡੇ","ਈਸਟਰ","ਉਤਕਲ ਦਿਵਸ","ਉਗਾਦੀ / ਗੁੜੀ ਪੜਵਾ","ਅੰਬੇਡਕਰ ਜਯੰਤੀ","ਉੜੀਆ ਅਤੇ ਤਮਿਲ ਨਵਾਂ ਸਾਲ","ਵਿਸਾਖੀ","ਵਿਸ਼ੂ","ਪੋਇਲਾ ਬੋਇਸ਼ਾਖ","ਰਾਮ ਨੌਮੀ","ਬੋਹਾਗ ਬਿਹੂ","ਮਹਾਵੀਰ ਜਯੰਤੀ","ਮਈ ਦਿਵਸ","ਬਕਰੀਦ","ਬੁੱਧ ਪੂਰਨਿਮਾ","ਪਹਿਲੀ ਰਾਜਾ","ਰਾਜਾ ਸੰਕ੍ਰਾਂਤੀ","ਮੁਹੱਰਮ","ਕਬੀਰ ਜਯੰਤੀ","ਰਥ ਯਾਤਰਾ","ਚੇਹਲਮ","ਆਜ਼ਾਦੀ ਦਿਵਸ","ਈਦ-ਏ-ਮਿਲਾਦ","ਰੱਖੜੀ","ਜਨਮ ਅਸ਼ਟਮੀ","ਗਣੇਸ਼ ਚਤੁਰਥੀ","ਨੁਆਖਾਈ","ਓਣਮ","ਨਵਰਾਤਰੇ ਸ਼ੁਰੂ","ਗਾਂਧੀ ਜਯੰਤੀ","ਮਹਾਂ ਸਪਤਮੀ","ਦੁਰਗਾ ਅਸ਼ਟਮੀ","ਮਹਾਂ ਨੌਮੀ","ਦੁਸਹਿਰਾ","ਕੁਮਾਰ ਪੂਰਨਿਮਾ","ਵਾਲਮੀਕਿ ਜਯੰਤੀ","ਕਰਵਾ ਚੌਥ","ਧਨਤੇਰਸ","ਦੀਵਾਲੀ","ਗੋਵਰਧਨ ਪੂਜਾ","ਭਾਈ ਦੂਜ","ਸਰਦਾਰ ਪਟੇਲ ਜਯੰਤੀ","ਛਠ ਪੂਜਾ","ਗੁਰੂ ਨਾਨਕ ਗੁਰਪੁਰਬ","ਕੱਤਕ ਪੂਰਨਿਮਾ","ਬਾਲੀ ਯਾਤਰਾ","ਸੇਂਟ ਫਰਾਂਸਿਸ ਜ਼ੇਵੀਅਰ","ਹਜ਼ਰਤ ਅਲੀ ਦਾ ਜਨਮ ਦਿਨ","ਕ੍ਰਿਸਮਸ ਦੀ ਪੂਰਵ ਸੰਧਿਆ","ਕ੍ਰਿਸਮਸ"]
+};
+
+
+function ask(msg,yes,no){
+  $("mtxt").textContent=msg;$("mno").style.display="";$("mno").textContent=t("cancel");$("myes").textContent=t("ok");
+  $("modal").classList.add("on");$("myes").focus();
+  $("myes").onclick=()=>{$("modal").classList.remove("on");if(yes)yes()};
+  $("mno").onclick=()=>{$("modal").classList.remove("on");if(no)no()};
+}
+function say(msg){$("mtxt").textContent=msg;$("mno").style.display="none";$("myes").textContent=t("ok");$("modal").classList.add("on");$("myes").onclick=()=>$("modal").classList.remove("on")}
+const LOC={en:"en-IN",hi:"hi-IN",hl:"en-IN",or:"or-IN",bn:"bn-IN",ta:"ta-IN",te:"te-IN",pa:"pa-IN"};
+const HC={n:"#1e88e5",h:"#f57c00",m:"#00a389",c:"#8e5bd9",o:"#d81b78"};
+const HOL=[[1,1,"n","New Year's Day"],[1,12,"n","Vivekananda Jayanti"],[1,13,"o","Lohri"],[1,14,"h","Makar Sankranti"],[1,15,"h","Pongal"],[1,15,"o","Guru Gobind Singh Jayanti"],[1,16,"o","Thiruvalluvar Day"],[1,23,"n","Netaji Jayanti"],[1,24,"m","Shab-e-Barat"],[1,26,"n","Republic Day"],
+[2,9,"m","Ramadan begins"],[2,11,"h","Vasant Panchami"],[2,19,"o","Shivaji Jayanti"],[2,20,"o","Guru Ravidas Jayanti"],
+[3,6,"h","Maha Shivaratri"],[3,10,"m","Eid al-Fitr"],[3,22,"h","Holika Dahan"],[3,23,"h","Holi"],[3,25,"c","Maundy Thursday"],[3,26,"c","Good Friday"],[3,28,"c","Easter"],
+[4,1,"o","Utkal Divas"],[4,7,"h","Ugadi / Gudi Padwa"],[4,14,"n","Ambedkar Jayanti"],[4,14,"h","Odia & Tamil New Year"],[4,14,"o","Baisakhi"],[4,14,"h","Vishu"],[4,15,"h","Poila Boishakh"],[4,15,"h","Rama Navami"],[4,15,"h","Bohag Bihu"],[4,19,"o","Mahavir Jayanti"],
+[5,1,"n","May Day"],[5,17,"m","Bakrid"],[5,20,"o","Buddha Purnima"],
+[6,14,"h","Pahili Raja"],[6,15,"h","Raja Sankranti"],[6,16,"m","Muharram"],[6,18,"o","Kabir Jayanti"],
+[7,5,"h","Rath Yatra"],[7,25,"m","Chehlum"],
+[8,15,"n","Independence Day"],[8,15,"m","Milad-un-Nabi"],[8,17,"h","Raksha Bandhan"],[8,25,"h","Janmashtami"],
+[9,4,"h","Ganesh Chaturthi"],[9,5,"h","Nuakhai"],[9,12,"h","Onam"],[9,30,"h","Navratri begins"],
+[10,2,"n","Gandhi Jayanti"],[10,6,"h","Maha Saptami"],[10,7,"h","Durga Ashtami"],[10,8,"h","Maha Navami"],[10,9,"h","Dussehra"],[10,15,"h","Kumar Purnima"],[10,15,"h","Valmiki Jayanti"],[10,18,"h","Karva Chauth"],[10,27,"h","Dhanteras"],[10,29,"h","Diwali"],[10,30,"h","Govardhan Puja"],[10,31,"h","Bhai Dooj"],[10,31,"n","Sardar Patel Jayanti"],
+[11,4,"h","Chhath Puja"],[11,14,"o","Guru Nanak Jayanti"],[11,14,"h","Kartik Purnima"],[11,14,"h","Bali Jatra"],
+[12,3,"c","St Francis Xavier"],[12,12,"m","Hazrat Ali Birthday"],[12,24,"c","Christmas Eve"],[12,25,"c","Christmas"]];
+let HM={};
+const FIXEDN=new Set(["New Year's Day","Vivekananda Jayanti","Lohri","Netaji Jayanti","Republic Day","Utkal Divas","Ambedkar Jayanti","Odia & Tamil New Year","Baisakhi","Vishu","Poila Boishakh","May Day","Independence Day","Gandhi Jayanti","Sardar Patel Jayanti","St Francis Xavier","Christmas Eve","Christmas"]);
+function buildHM(){HM={};HOL.forEach(h=>{if(YEAR===2027||FIXEDN.has(h[3])){const k=h[0]*100+h[1];(HM[k]=HM[k]||[]).push([h[2],h[3]])}})}
+buildHM();
+
+let S={flips:{},added:{},pauses:[]};
+try{const r=localStorage.getItem(KEY);if(r)S=JSON.parse(r)}catch(e){}
+if(!S.flips)S.flips={};
+if(!S.added){S.added={};for(const k in S.flips)S.added[k]=1}
+if(!S.pauses)S.pauses=[];
+if(!S.v)S.v=2;   // data version: add migrations here when the saved format changes
+if(Number.isInteger(S.year)&&S.year>=2026&&S.year<=2040)YEAR=S.year;
+function save(){
+  let j="";try{j=JSON.stringify(S);localStorage.setItem(KEY,j)}catch(e){}
+  if(PR&&j)PR.set({key:KEY,value:j}).catch(()=>{});
+  syncWidget();
+}
+const $=id=>document.getElementById(id);
+const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const rs=n=>"₹"+n.toLocaleString("en-IN");
+function t(k,o){const i=K.indexOf(k);let s=(T[S.lang||"en"]||T.en)[i]||T.en[i]||k;if(o)for(const x in o)s=s.split("{"+x+"}").join(o[x]);if(YEAR!==2027)s=s.split("2027").join(String(YEAR));return s}
+const loc=()=>LOC[S.lang||"en"]||"en-IN";
+let busy=false,sel=null,viewM=0,histM=-1,holOpen=false,shownTot=0,dreamEdit=false,dtmp=null;const prevSt={};
+function now(){const f=$("fake").value;if(f){const[y,m,d]=f.split("-").map(Number);return new Date(y,m-1,d,12)}return new Date()}
+function dayNum(d){return Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(YEAR,0,1))/864e5)+1}
+function dateOf(n){return new Date(YEAR,0,n)}
+function fmt(d){return d.toLocaleDateString(loc(),{day:"numeric",month:"short",year:"numeric"})}
+function mName(m){return new Date(YEAR,m,1).toLocaleString(loc(),{month:"long"})}
+function today(){const x=dayNum(now());return(x>=1&&x<=365)?x:null}
+function activeDay(){return sel||today()}
+function isPaused(n){const x=dayNum(now());return S.pauses.some(r=>n>=r.from&&n<=(r.to===null?x:r.to))}
+function openPause(n){return S.pauses.some(r=>r.to===null&&n>=r.from)}
+function addedDays(){return Object.keys(S.added).filter(k=>S.flips[k]).map(Number)}
+function doFlip(n){
+  if(S.flips[n])return null;
+  const u=new Set(Object.values(S.flips)),pool=[];
+  for(let i=1;i<=365;i++)if(!u.has(i))pool.push(i);
+  const a=pool[Math.floor(Math.random()*pool.length)];
+  S.flips[n]=a;save();cancelDay(n);return a;
+}
+// ---- flip animations ----
+function flipOne(s,i){s.classList.remove("fl");void s.offsetWidth;s.style.animationDelay=(i*55)+"ms";s.classList.add("fl")}
+function ft(el,str){
+  str=String(str);if(el._v===str)return;el._v=str;
+  const ch=[...str];
+  if(!el.classList.contains("fd")||el.children.length!==ch.length){el.classList.add("fd");el.innerHTML=ch.map(c=>'<span class="fc">'+esc(c)+'</span>').join("");[...el.children].forEach(flipOne);return}
+  ch.forEach((c,i)=>{const s=el.children[i];if(s.textContent!==c){s.textContent=c;flipOne(s,i)}});
+}
+function fe(el,str){if(el._v===str)return;el._v=str;el.textContent=str;el.classList.add("fe");el.classList.remove("fl");void el.offsetWidth;el.classList.add("fl")}
+function roll(el,from,to,f){
+  clearInterval(el._r);const st=Math.max(1,Math.min(12,Math.abs(to-from)));let i=0;
+  el._r=setInterval(()=>{i++;ft(el,f(Math.round(from+(to-from)*i/st)));if(i>=st)clearInterval(el._r)},60);
+}
+function burst(){
+  const sc=$("scene");
+  for(let i=0;i<16;i++){const c=document.createElement("div");c.className="coin";c.style.left=(5+Math.random()*90)+"%";c.style.animationDelay=(Math.random()*.4)+"s";sc.appendChild(c);setTimeout(()=>c.remove(),1900)}
+}
+function setDay(a,d){
+  const n=$("dayNo"),dd=$("ddate");
+  if(a===null){fe($("dlabel"),dayNum(d)<1?t("notyet",{n:1-dayNum(d)}):t("ended"));n.style.display=dd.style.display="none";return}
+  n.style.display=dd.style.display="";
+  fe($("dlabel"),(sel?t("sel"):t("today"))+" • "+t("day"));ft(n,String(a));fe(dd,"• "+fmt(dateOf(a)));
+}
+// ---- main render ----
+function render(){
+  const td=today(),d=now(),fl=S.flips,ad=S.added;
+  if(sel===td)sel=null;
+  const days=addedDays(),sum=days.reduce((x,k)=>x+fl[k],0),cnt=days.length;
+  const past=Math.min(dayNum(d)-1,365),pausedNow=td!==null&&isPaused(td),a=activeDay();
+  if(!$("tot")._v){ft($("tot"),rs(0));ft($("left"),rs(66795))}
+  if(sum!==shownTot){roll($("tot"),shownTot,sum,rs);roll($("left"),66795-shownTot,66795-sum,rs);shownTot=sum}
+  ft($("cnt"),cnt+"/365");
+  $("pbar").style.width=(cnt/365*100)+"%";
+  const b=$("flip"),ab=$("add"),card=$("card3d");
+  $("back").style.display=(sel&&sel!==td)?"inline-block":"none";
+  const ubt=$("undo");ubt.style.display=(a!==null&&ad[a]&&!busy)?"inline-block":"none";ubt.textContent=t("undo");
+  const fk=$("fake").value;$("tbanner").style.display=fk?"flex":"none";if(fk)$("tbanner").textContent=t("tbanner",{d:fk});
+  if(!busy){
+    if(a===null){
+      b.disabled=ab.disabled=true;b.textContent=t("flip");ab.textContent=t("add");
+      setDay(null,d);$("fronttxt").textContent=t("soon");card.classList.remove("flipped");$("msg").textContent="";
+    }else{
+      setDay(a,d);
+      if(fl[a]){
+        b.disabled=true;b.textContent=t("flipped");ft($("res"),"₹"+fl[a]);card.classList.add("flipped");
+        if(ad[a]){ab.disabled=true;ab.textContent=t("added");$("msg").textContent=""}
+        else{ab.disabled=false;ab.textContent=t("addamt",{n:fl[a]});$("msg").textContent=t("m_put",{n:fl[a]})}
+      }else{
+        const blk=!sel&&a===td&&pausedNow;
+        b.disabled=blk;b.textContent=blk?t("pauseon"):t("flip");ab.disabled=true;ab.textContent=t("add");
+        card.classList.remove("flipped");$("fronttxt").textContent=blk?t("pauseon"):t("tap");$("msg").textContent=blk?t("m_pause"):"";
+      }
+    }
+  }
+  // month page
+  const m=viewM,dim=new Date(YEAR,m+1,0).getDate(),off=new Date(YEAR,m,1).getDay();
+  let ms=0,mc=0,hl="",hcnt=0;
+  for(let day=1;day<=dim;day++){const n=dayNum(new Date(YEAR,m,day));if(fl[n]&&ad[n]){ms+=fl[n];mc++}}
+  let h='<div class="page mon m'+(m%3)+'" role="group" aria-label="'+esc(mName(m)+" "+YEAR)+'"><div class="mh"><h3>'+rs(ms)+'</h3><span>'+mc+' '+t("days")+'</span></div><div class="g">';
+  for(let i=0;i<7;i++)h+='<div class="h">'+esc(new Date(2017,0,1+i).toLocaleString(loc(),{weekday:"narrow"}))+'</div>';
+  for(let i=0;i<off;i++)h+='<div class="c off"></div>';
+  for(let day=1;day<=dim;day++){
+    const n=dayNum(new Date(YEAR,m,day)),row=Math.floor((off+day-1)/7)%2,sun=(off+day-1)%7===0,hs=HM[(m+1)*100+day];
+    const st=(fl[n]&&ad[n])?"done":fl[n]?"pend":(n<=past||(n===td&&pausedNow))?(isPaused(n)?"paus":"miss"):"";
+    let cls="c r"+row+(sun?" sun":"")+(st?" "+st+(st!=="done"?" tap":""):""),inner='<b>'+day+'</b>';
+    if(st==="done")inner+='<span class="am">₹'+fl[n]+'</span>';
+    else if(st==="pend")inner+='<span class="am">⏳</span>';
+    else if(st==="paus")inner+='<span class="am">⏸</span>';
+    else if(st==="miss")inner+='<span class="am">🎴</span>';
+    let sty="";
+    if(hs){cls+=" hd";sty=' style="--hc:'+HC[hs[0][0]]+'"';inner+='<span class="hn">'+SYM[hs[0][0]]+esc(fname(hs[0][1]))+(hs.length>1?" +":"")+'</span>';hs.forEach(x=>{hcnt++;hl+='<div class="hrow" style="--hc:'+HC[x[0]]+'"><b>'+day+'</b><span><em class="sy">'+SYM[x[0]]+'</em> '+esc(fname(x[1]))+'</span></div>'})}
+    if(n===td)cls+=" today";
+    if(n===sel)cls+=" sel";
+    if(prevSt[n]!==undefined&&prevSt[n]!==st)cls+=" cflip";
+    prevSt[n]=st;
+    const lab=fmt(dateOf(n))+(hs?", "+hs.map(x=>fname(x[1])).join(", "):"")+(st==="done"?", "+t("added")+" ₹"+fl[n]:st==="pend"?", "+t("t_add"):st==="paus"?", "+t("t_pause"):st==="miss"?", "+t("t_miss"):"")+(n===td?", "+t("today"):"");
+    h+='<div class="'+cls+'"'+sty+' data-n="'+n+'" aria-label="'+esc(lab)+'"'+(st&&st!=="done"?' role="button" tabindex="0"':' role="img"')+'>'+inner+'</div>';
+  }
+  h+='</div>'+(hl?'<div class="hl2"><button class="holbtn" id="holbtn"><span>'+t("hol")+' ('+hcnt+')</span><span class="arrow'+(holOpen?" up":"")+'">▾</span></button><div class="hlist'+(holOpen?" open":"")+'">'+hl+'<div class="sm" style="margin-top:6px">'+t("hol_note")+'</div></div></div>':'')+'</div>';
+  $("book").innerHTML=h;
+  fe($("mname"),mName(m)+" "+YEAR);$("msub").textContent=t("mon_of",{n:m+1});
+  $("prev").disabled=m===0;$("next").disabled=m===11;
+  $("prev").setAttribute("aria-label",m>0?mName(m-1):"");$("next").setAttribute("aria-label",m<11?mName(m+1):"");
+  $("dots").innerHTML=Array.from({length:12},(_,i)=>'<i data-m="'+i+'" class="'+(i===m?'on':'')+'"></i>').join("");
+  // history
+  const ks=days.filter(n=>histM<0||dateOf(n).getMonth()===histM).sort((x,y)=>y-x);
+  const hh=ks.length?ks.map(n=>'<tr><td class="dn">'+t("day")+' '+n+'</td><td>'+esc(fmt(dateOf(n)))+'</td><td><span class="pill">₹'+fl[n]+'</span></td><td><button class="btn2 ub" data-n="'+n+'" aria-label="'+esc(t("undo"))+'">↩</button></td></tr>').join(""):'<tr><td colspan="4" class="sm" style="padding:12px">'+t("norec")+'</td></tr>';
+  if($("hist")._h!==hh){$("hist")._h=hh;$("hist").innerHTML=hh}
+  renderExtra(past);
+  $("nstat").textContent=remindOn()?"🔔 "+rtimeLabel():"🔕";
+  $("rtog").textContent=remindOn()?t("r_on"):t("r_off");
+  renderBackup();
+}
+function renderExtra(past){
+  const td=today(),fl=S.flips,list=[];
+  for(let n=1;n<=past;n++)if(!S.added[n])list.push(n);
+  ft($("pcount"),String(list.length));const tb=$("tbadge");tb.textContent=list.length;tb.style.display=list.length?"":"none";
+  const op=S.pauses.find(r=>r.to===null);
+  $("pause").textContent=op?t("rbtn"):t("pbtn");
+  $("pause").disabled=!op&&td===null;
+  $("pstat").textContent=op?t("pst_on",{n:op.from}):t("pst_off");
+  const ph=list.length?list.map(n=>{
+    const f=fl[n],tag=f?t("t_add"):isPaused(n)?t("t_pause"):t("t_miss");
+    return '<div class="prow"><div><b>'+t("day")+' '+n+'</b> <span class="sm">'+esc(fmt(dateOf(n)))+'</span></div><span class="tag">'+tag+'</span><button class="btn2 go" data-n="'+n+'">'+(f?t("b_add"):t("b_flip"))+'</button></div>';
+  }).join(""):'<div class="sm" style="padding:10px">'+t("clear")+'</div>';
+  if($("plist")._h!==ph){$("plist")._h=ph;$("plist").innerHTML=ph}
+  const hm=$("hm");
+  if(!hm.options.length){hm.innerHTML='<option value="-1">'+t("allm")+'</option>'+Array.from({length:12},(_,i)=>'<option value="'+i+'">'+esc(mName(i))+'</option>').join("");hm.value=histM}
+  const fd=addedDays().filter(n=>histM<0||dateOf(n).getMonth()===histM);
+  fe($("hsum"),fd.length+" "+t("days")+" • "+rs(fd.reduce((x,k)=>x+fl[k],0)));
+  if(!dreamEdit)renderDream();
+}
+function renderDream(){
+  const B=$("dreamBox"),D=S.dream,sum=addedDays().reduce((x,k)=>x+S.flips[k],0);
+  if(!D){B.innerHTML='<div class="sm" style="margin-bottom:10px">'+t("dhint")+'</div><button class="btn2" id="dnew">'+t("dnew")+'</button>';return}
+  const img=D.img?'<img class="dimg" src="'+D.img+'" alt="">':'<div class="dimg" style="display:flex;align-items:center;justify-content:center;font-size:40px">🌟</div>';
+  let info;
+  if(D.price>0){const p=Math.min(100,Math.round(sum/D.price*100));info='<div class="bar" style="margin:8px 0 4px;animation:none"><i style="width:'+p+'%"></i></div><div class="sm">'+(sum>=D.price?t("dok"):t("dlft",{a:rs(sum),b:rs(D.price),p:p,c:rs(D.price-sum)}))+'</div>'}
+  else info='<div class="sm" style="margin-top:6px">'+t("dso",{n:rs(sum)})+'</div>';
+  B.innerHTML='<div class="dream">'+img+'<div style="flex:1"><b style="font-size:17px">'+esc(D.name)+'</b>'+info+'</div></div><button class="btn2" id="dedit" style="margin-top:10px">'+t("dedit")+'</button>';
+}
+function openDreamForm(){
+  const D=S.dream||{};dtmp={img:D.img||""};dreamEdit=true;
+  $("dreamBox").innerHTML='<input class="fld" id="dname" maxlength="40" placeholder="'+esc(t("dname"))+'" value="'+esc(D.name||"")+'"><input class="fld" id="dprice" type="number" inputmode="numeric" placeholder="'+esc(t("dprice"))+'" value="'+(D.price||"")+'"><div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><label class="btn2" for="dfile">'+t("dphoto")+'</label><input type="file" id="dfile" accept="image/*" hidden><img id="dprev" class="dimg" style="width:56px;height:56px;'+(dtmp.img?'':'display:none')+'" src="'+dtmp.img+'" alt=""></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn2" id="dsave">'+t("save")+'</button><button class="btn2" id="dcancel">'+t("cancel")+'</button>'+(S.dream?'<button class="btn2" id="ddel">'+t("remove")+'</button>':'')+'</div>';
+}
+function shrink(file){return new Promise((res,rej)=>{const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,640/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext("2d").drawImage(im,0,0,c.width,c.height);res(c.toDataURL("image/jpeg",.72))};im.onerror=rej;im.src=fr.result};fr.onerror=rej;fr.readAsDataURL(file)})}
+function goM(m){
+  m=Math.max(0,Math.min(11,m));if(m===viewM)return;
+  const dir=m>viewM?"fr":"fl";viewM=m;render();
+  const p=$("book").firstElementChild;if(p)p.classList.add(dir);
+}
+function startFlip(){
+  const a=activeDay();if(a===null||S.flips[a]||busy)return;
+  if(!sel&&a===today()&&isPaused(a))return;
+  busy=true;$("flip").disabled=true;
+  const card=$("card3d");card.classList.add("shake");
+  setTimeout(()=>{
+    card.classList.remove("shake");
+    const r=doFlip(a);ft($("res"),"₹"+r);scheduleAll();
+    card.classList.add("flipped");burst();$("msg").textContent=t("m_put",{n:r});
+    setTimeout(()=>{busy=false;render()},900);
+  },550);
+}
+function doAdd(){
+  const a=activeDay();if(a===null||!S.flips[a]||S.added[a]||busy)return;
+  S.added[a]=1;save();cancelAdd(a);
+  const amt=S.flips[a];
+  sel=null;viewM=dateOf(a).getMonth();burst();render();
+  $("msg").textContent=t("m_add",{d:a,n:amt});
+}
+function applySettings(){
+  document.documentElement.classList.toggle("light",S.theme==="light");
+  document.documentElement.classList.toggle("calm",!!S.calm);$("calmCb").checked=!!S.calm;
+  document.body.style.zoom=S.zoom||1;
+  $("tt").textContent=S.theme==="light"?"☀️":"🌙";
+  document.querySelectorAll("#segTheme button").forEach(b=>b.classList.toggle("on",b.dataset.v===(S.theme||"dark")));
+  document.querySelectorAll("#segZoom button").forEach(b=>b.classList.toggle("on",+b.dataset.v===(S.zoom||1)));
+  const m=document.querySelector("meta[name=theme-color]");if(m)m.content=S.theme==="light"?"#efe2bd":"#062a20";
+}
+function applyLang(){
+  const l=S.lang||"en";document.documentElement.lang=l==="hl"?"en":l;
+  document.querySelectorAll("[data-i]").forEach(e=>{e.textContent=t(e.dataset.i)});
+  $("lg").innerHTML=[["n","nat"],["h","hin"],["m","mus"],["c","chr"],["o","oth"]].map(x=>'<span><i style="background:'+HC[x[0]]+'"></i><b style="color:'+HC[x[0]]+'">'+SYM[x[0]]+'</b>'+esc(t(x[1]))+'</span>').join("");
+  $("hm").innerHTML="";$("lang").value=l;
+  $("note").textContent=LN?"":t("note_w");
+  $("rtime").value=S.rtime||"16:00";
+  $("tt").setAttribute("aria-label",t("theme"));$("fake").setAttribute("aria-label",t("testd"));$("hm").setAttribute("aria-label",t("rec"));
+  $("lang").setAttribute("aria-label",t("lang"));$("rtime").setAttribute("aria-label",t("rtime"));$("scene").setAttribute("aria-label",t("flip"));
+  $("calmCb").setAttribute("aria-label",t("calm"));
+  $("rtime2").value=S.rtime2||"21:00";$("rtime2").setAttribute("aria-label",t("rtime2"));$("yearSel").setAttribute("aria-label",t("yr"));
+  renderLockSettings();syncWidget();
+}
+// ---- handlers ----
+$("flip").onclick=startFlip;$("scene").onclick=startFlip;$("add").onclick=doAdd;
+$("back").onclick=()=>{sel=null;render()};
+$("prev").onclick=()=>goM(viewM-1);$("next").onclick=()=>goM(viewM+1);
+$("dots").onclick=e=>{const i=e.target.closest("i");if(i)goM(+i.dataset.m)};
+$("gotoday").onclick=()=>{const x=today();goM(x?dateOf(x).getMonth():0)};
+$("book").onclick=e=>{const hb=e.target.closest("#holbtn");if(hb){holOpen=!holOpen;hb.nextElementSibling.classList.toggle("open",holOpen);hb.querySelector(".arrow").classList.toggle("up",holOpen);return}const c=e.target.closest(".c.tap");if(!c||busy)return;sel=+c.dataset.n;render();window.scrollTo({top:0,behavior:"smooth"})};
+let tx=0,ty=0;
+$("book").addEventListener("touchstart",e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+$("book").addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)goM(viewM+(dx<0?1:-1))},{passive:true});
+$("fake").onchange=()=>{sel=null;const x=today();viewM=x?dateOf(x).getMonth():0;render()};
+$("reset").onclick=()=>ask(t("c_reset"),()=>{S=freshState(YEAR);save();stateChanged()});
+$("realdt").onclick=()=>{$("fake").value="";$("fake").dispatchEvent(new Event("change"))};
+$("hm").onchange=e=>{histM=+e.target.value;render()};
+$("plist").onclick=e=>{const b=e.target.closest(".go");if(!b)return;sel=+b.dataset.n;viewM=dateOf(sel).getMonth();render();showTab("home")};
+$("pause").onclick=()=>{
+  const x=today(),op=S.pauses.find(r=>r.to===null);
+  if(op){op.to=x===null?Math.min(dayNum(now())-1,365):x-1;if(op.to<op.from)S.pauses=S.pauses.filter(r=>r!==op)}
+  else{if(x===null)return;S.pauses.push({from:x,to:null})}
+  save();render();scheduleAll();
+};
+$("dreamBox").onclick=e=>{
+  const id=(e.target.closest("button")||{}).id;
+  if(id==="dnew"||id==="dedit")openDreamForm();
+  else if(id==="dcancel"){dreamEdit=false;renderDream()}
+  else if(id==="ddel"){ask(t("c_dd"),()=>{S.dream=null;save();dreamEdit=false;renderDream()})}
+  else if(id==="dsave"){const name=$("dname").value.trim();if(!name){say(t("a_name"));return}
+    S.dream={name:name,price:Math.max(0,+$("dprice").value||0),img:dtmp.img};save();dreamEdit=false;renderDream()}
+};
+$("dreamBox").onchange=async e=>{
+  if(e.target.id!=="dfile"||!e.target.files[0])return;
+  try{dtmp.img=await shrink(e.target.files[0]);const p=$("dprev");p.src=dtmp.img;p.style.display="block"}catch(x){}
+};
+$("segTheme").onclick=e=>{const b=e.target.closest("button");if(b){S.theme=b.dataset.v;save();applySettings()}};
+$("segZoom").onclick=e=>{const b=e.target.closest("button");if(b){S.zoom=+b.dataset.v;save();applySettings()}};
+$("tt").onclick=()=>{S.theme=S.theme==="light"?"dark":"light";save();applySettings()};
+$("lang").onchange=e=>{S.lang=e.target.value;save();dreamEdit=false;applyLang();render();refreshSetup();if(LN&&S.notif)scheduleAll()};
+{const x=today();viewM=x?dateOf(x).getMonth():0}
+
+// ===== State helpers, widget, reminders, backup, export =====
+const pad=n=>String(n).padStart(2,"0");
+const stamp=()=>{const d=new Date();return d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())};
+const totalSaved=()=>addedDays().reduce((a,k)=>a+S.flips[k],0);
+const FONT='system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif';
+function cleanState(s){
+  if(!s||typeof s!=="object")return null;
+  const fl={},ad={},seen=new Set();
+  for(const k in (s.flips||{})){const n=+k,v=+s.flips[k];if(Number.isInteger(n)&&n>=1&&n<=365&&Number.isInteger(v)&&v>=1&&v<=365&&!seen.has(v)){fl[n]=v;seen.add(v)}}
+  for(const k in (s.added||{}))if(fl[+k])ad[+k]=1;
+  const pa=(Array.isArray(s.pauses)?s.pauses:[]).filter(r=>r&&Number.isInteger(r.from)&&(r.to===null||Number.isInteger(r.to))).map(r=>({from:r.from,to:r.to}));
+  const o=Object.assign({},s,{flips:fl,added:ad,pauses:pa});
+  if(!T[o.lang])delete o.lang;
+  if(o.dream&&!(typeof o.dream.name==="string"&&o.dream.name))delete o.dream;
+  if(o.dream&&o.dream.img&&!/^data:image\//.test(o.dream.img))o.dream.img="";
+  if(o.rtime&&!/^\d\d:\d\d$/.test(o.rtime))delete o.rtime;
+  if(o.rtime2&&!/^\d\d:\d\d$/.test(o.rtime2))delete o.rtime2;
+  if(!(Number.isInteger(o.year)&&o.year>=2026&&o.year<=2040))delete o.year;
+  if(o.lock&&!(typeof o.lock.s==="string"&&typeof o.lock.h==="string"))delete o.lock;
+  o.v=2;
+  return o;
+}
+function stateChanged(){
+  YEAR=(Number.isInteger(S.year)&&S.year>=2026&&S.year<=2040)?S.year:2027;applyYear();
+  shownTot=0;$("tot")._v="";$("left")._v="";sel=null;busy=false;$("msg").textContent="";
+  for(const k in prevSt)delete prevSt[k];
+  const x=today();viewM=x?dateOf(x).getMonth():0;
+  applySettings();applyLang();render();scheduleAll().then(refreshSetup);
+}
+function syncWidget(){
+  if(!PR)return;
+  const hide=!!S.lock;
+  const L={flip:t("flip"),addamt:hide?t("add"):t("addamt"),done:hide?t("added"):t("w_done"),paused:t("pauseon"),notyet:t("notyet"),ended:t("ended"),tot:t("tot"),day:t("day")};
+  PR.set({key:"save365_widget",value:JSON.stringify({year:YEAR,hide:hide,flips:S.flips,added:S.added,pauses:S.pauses,L:L})}).catch(()=>{});
+}
+function doUndo(n){if(n===null||!S.added[n])return;ask(t("c_undo"),()=>{delete S.added[n];save();render();scheduleAll()})}
+// ---- reminders ----
+function rtimeParts(){const p=(S.rtime||"16:00").split(":");return[+p[0]||0,+p[1]||0]}
+function rtimeLabel(){const q=rtimeParts();return new Date(2000,0,1,q[0],q[1]).toLocaleTimeString(loc(),{hour:"numeric",minute:"2-digit"})}
+function remindOn(){return LN?S.notif!==false:(S.notif===true&&("Notification" in window)&&Notification.permission==="granted")}
+function cancelDay(n){if(LN)LN.cancel({notifications:[{id:n}]}).catch(()=>{})}
+function nextReminder(){
+  const q=rtimeParts(),t0=Date.now();
+  for(let n=1;n<=365;n++){
+    if(S.flips[n]||isPaused(n)||openPause(n))continue;
+    const at=new Date(YEAR,0,n,q[0],q[1],0);if(at.getTime()>t0)return at;
+  }
+  return null;
+}
+async function doSchedule(){
+  if(!LN)return false;
+  try{
+    const pend=await LN.getPending();
+    if(pend.notifications.length)await LN.cancel({notifications:pend.notifications.map(x=>({id:x.id}))});
+    if(S.notif===false)return false;
+    let p=await LN.checkPermissions();
+    if(p.display!=="granted")p=await LN.requestPermissions();
+    if(p.display!=="granted")return false;
+    try{await LN.createChannel({id:"daily",name:"Daily Flip Reminder",importance:4,visibility:1})}catch(e){}
+    const q=rtimeParts(),list=[],t0=Date.now();
+    for(let n=1;n<=365;n++){
+      if(S.flips[n]||isPaused(n)||openPause(n))continue;
+      const at=new Date(YEAR,0,n,q[0],q[1],0);
+      if(at.getTime()<=t0)continue;
+      list.push({id:n,title:t("n_title"),body:t("n_body",{n:n}),schedule:{at:at,allowWhileIdle:true},channelId:"daily"});
+    }
+    const rt=dayNum(new Date());
+    if(rt>=1&&rt<=365&&S.flips[rt]&&!S.added[rt]){
+      const q2=rtime2Parts(),at2=new Date(YEAR,0,rt,q2[0],q2[1],0);
+      if(at2.getTime()>t0)list.push({id:1000+rt,title:t("n2_title"),body:t("n2_body"),schedule:{at:at2,allowWhileIdle:true},channelId:"daily"});
+    }
+    if(list.length)await LN.schedule({notifications:list});
+    return true;
+  }catch(e){return false}
+}
+let schQ=Promise.resolve();
+function scheduleAll(){schQ=schQ.then(doSchedule,doSchedule);return schQ}
+let lastNotified="";
+function checkNotif(){
+  if(LN||!remindOn())return;
+  const d=new Date(),key=d.toDateString(),q=rtimeParts();
+  if((d.getHours()>q[0]||(d.getHours()===q[0]&&d.getMinutes()>=q[1]))&&lastNotified!==key){
+    const x=dayNum(d);
+    if(x>=1&&x<=365&&!S.flips[x]&&!isPaused(x)){lastNotified=key;try{new Notification(t("n_title"),{body:t("n_body",{n:x})})}catch(e){}}
+  }
+}
+const BRANDS=[["xiaomi|redmi|poco","Xiaomi / Redmi / POCO","Settings > Apps > Manage apps > 365 Saving","ba_x"],["oppo|realme|oneplus","Oppo / Realme / OnePlus","Settings > Battery > App battery management > 365 Saving","ba_o"],["vivo|iqoo","Vivo / iQOO","Settings > Battery > Background power consumption > 365 Saving","ba_v"],["samsung","Samsung","Settings > Apps > 365 Saving > Battery","ba_s"],["","Android","Settings > Apps > 365 Saving > Battery","ba_g"]];
+async function refreshSetup(){
+  let granted=false,alarmOk=null;
+  if(LN){
+    try{const p=await LN.checkPermissions();granted=p.display==="granted"}catch(e){}
+    try{const e=await LN.checkExactNotificationSetting();alarmOk=e.exact_alarm==="granted"}catch(e){alarmOk=null}
+  }else granted=("Notification" in window)&&Notification.permission==="granted";
+  $("ic1").textContent=granted?"✅":"⚠️";$("bAllow").style.display=granted?"none":"";
+  $("stAlarm").style.display=(LN&&alarmOk!==null)?"":"none";
+  $("ic2").textContent=alarmOk?"✅":"⚠️";$("bAlarm").style.display=alarmOk?"none":"";
+  let man="";
+  if(DV){try{const i=await DV.getInfo();man=(i.manufacturer||"").toLowerCase()}catch(e){}}
+  const b=BRANDS.find(x=>x[0]&&new RegExp(x[0]).test(man))||BRANDS[BRANDS.length-1];
+  $("phoneSteps").textContent=t("n_phone",{b:b[1]})+": "+b[2]+" → "+t(b[3]);
+  let pc=0;
+  if(LN){try{pc=(await LN.getPending()).notifications.length}catch(e){}}
+  else if(remindOn()&&nextReminder())pc=1;
+  const nx=nextReminder();
+  $("pendInfo").textContent=(pc>0&&nx)?t("n_pend",{n:pc,d:nx.toLocaleString(loc(),{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"})}):t("n_none");
+}
+$("rtog").onclick=async()=>{
+  if(LN){
+    S.notif=(S.notif===false);save();
+    const ok=await scheduleAll();
+    if(S.notif&&!ok)say(t("a_perm"));
+    render();refreshSetup();return;
+  }
+  if(!("Notification" in window))return;
+  if(remindOn()){S.notif=false;save();render();refreshSetup();return}
+  const p=await Notification.requestPermission();S.notif=(p==="granted");save();render();refreshSetup();
+};
+$("rtime").onchange=e=>{if(!e.target.value)return;S.rtime=e.target.value;save();render();scheduleAll().then(refreshSetup)};
+$("bAllow").onclick=async()=>{
+  if(LN){try{await LN.requestPermissions()}catch(e){}await scheduleAll()}
+  else if("Notification" in window)await Notification.requestPermission();
+  refreshSetup();render();
+};
+$("bAlarm").onclick=async()=>{try{await LN.changeExactNotificationSetting()}catch(e){}};
+$("bCheck").onclick=()=>{scheduleAll().then(()=>{render();refreshSetup()})};
+$("test").onclick=async()=>{
+  if(!LN)return;
+  try{
+    const p=await LN.requestPermissions();
+    if(p.display!=="granted"){say(t("a_perm"));return}
+    try{await LN.createChannel({id:"daily",name:"Daily Flip Reminder",importance:4,visibility:1})}catch(e){}
+    await LN.schedule({notifications:[{id:9999,title:"✅",body:t("n_title"),schedule:{at:new Date(Date.now()+10000),allowWhileIdle:true},channelId:"daily"}]});
+    say(t("a_tst"));
+  }catch(e){say(t("a_fail"))}
+};
+document.addEventListener("visibilitychange",()=>{if(!document.hidden){scheduleAll().then(refreshSetup)}});
+setInterval(()=>{checkNotif();checkNotif2()},30000);checkNotif();checkNotif2();
+// ---- share / save files ----
+function b64(blob){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(String(r.result).split(",")[1]);r.onerror=rej;r.readAsDataURL(blob)})}
+async function deliver(blob,name,mime,title,text){
+  try{
+    if(FS&&SH){
+      const r=await FS.writeFile({path:name,data:await b64(blob),directory:"CACHE"});
+      await SH.share({title:title,text:text||"",files:[r.uri],dialogTitle:title});
+      return true;
+    }
+    const file=new File([blob],name,{type:mime});
+    if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:title,text:text||""});return true}
+    const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),4000);return true;
+  }catch(e){
+    if(e&&/cancel|abort/i.test(String(e.message||e)))return false;
+    say(t("a_fail"));return false;
+  }
+}
+function showImage(url){$("mtxt").innerHTML='<img alt="" src="'+url+'" style="max-width:100%;border-radius:12px">';$("mno").style.display="none";$("myes").textContent=t("ok");$("modal").classList.add("on");$("myes").onclick=()=>$("modal").classList.remove("on")}
+// ---- backup / restore ----
+function renderBackup(){
+  const n=addedDays().length,never=!S.lastBackup,due=!never&&(Date.now()-S.lastBackup>30*864e5);
+  let txt=never?t("bk_never"):t("bk_last",{d:fmt(new Date(S.lastBackup))});
+  if(due)txt+="\n"+t("bk_due");
+  $("bkinfo").textContent=txt;
+  $("sbadge").style.display=(n>=3&&(never||due))?"":"none";
+}
+$("bkSave").onclick=async()=>{
+  const blob=new Blob([JSON.stringify({app:"save365",v:1,at:Date.now(),S:S})],{type:"application/json"});
+  if(await deliver(blob,"saving365-backup-"+stamp()+".json","application/json",t("bk_t"),"")){S.lastBackup=Date.now();save();render()}
+};
+$("bkLoad").onclick=()=>$("bkFile").click();
+$("bkFile").onchange=e=>{
+  const f=e.target.files[0];e.target.value="";if(!f)return;
+  const fr=new FileReader();
+  fr.onerror=()=>say(t("a_bad"));
+  fr.onload=()=>{
+    let o=null;try{o=JSON.parse(fr.result)}catch(x){}
+    const n=(o&&o.app==="save365")?cleanState(o.S):null;
+    if(!n){say(t("a_bad"));return}
+    const ks=Object.keys(n.added),sum=ks.reduce((a,k)=>a+n.flips[k],0);
+    ask(t("c_restore")+"\n"+ks.length+"/365 • "+rs(sum),()=>{S=n;if(!S.lastBackup)S.lastBackup=Date.now();save();stateChanged();say(t("a_rest"))});
+  };
+  fr.readAsText(f);
+};
+// ---- CSV ----
+function csvEsc(v){v=String(v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}
+function buildCsv(){
+  const plain=x=>x.replace(/^[^\p{L}\p{N}]+/u,"");
+  const rows=[[t("day"),t("dateh"),"INR","✔"]];
+  Object.keys(S.flips).map(Number).sort((a,b)=>a-b).forEach(n=>{const d=dateOf(n);rows.push([n,d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate()),S.flips[n],S.added[n]?plain(t("added")):plain(t("t_add"))])});
+  rows.push([]);rows.push([t("tot"),"","",totalSaved()]);
+  return "\ufeff"+rows.map(r=>r.map(csvEsc).join(",")).join("\r\n");
+}
+$("exCsv").onclick=()=>deliver(new Blob([buildCsv()],{type:"text/csv;charset=utf-8"}),"saving365-record-"+stamp()+".csv","text/csv",t("ex_csv"),"");
+// ---- share card ----
+function rr(x,X,Y,w,h,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath()}
+function cardCanvas(){
+  const W=1080,H=1350,c=document.createElement("canvas");c.width=W;c.height=H;const x=c.getContext("2d");
+  const sum=totalSaved(),cnt=addedDays().length;
+  let g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,"#14634a");g.addColorStop(1,"#062a20");x.fillStyle=g;x.fillRect(0,0,W,H);
+  x.textAlign="center";x.textBaseline="alphabetic";
+  x.fillStyle="#f4c04e";x.font="bold 64px "+FONT;
+  t("title").split("\n").forEach((l,i)=>x.fillText(l,W/2,130+i*78));
+  x.fillStyle="#fff6df";x.font="bold 200px "+FONT;x.fillText(rs(sum),W/2,440);
+  x.fillStyle="#f4c04e";x.font="bold 38px "+FONT;x.fillText(t("sc_saved"),W/2,505);
+  x.fillStyle="#fff6df";x.font="600 46px "+FONT;x.fillText(cnt+" / 365 "+t("sc_days"),W/2,585);
+  rr(x,100,615,880,28,14);x.fillStyle="rgba(255,246,223,.18)";x.fill();
+  if(cnt>0){rr(x,100,615,Math.max(28,880*cnt/365),28,14);g=x.createLinearGradient(100,0,980,0);g.addColorStop(0,"#d99a1f");g.addColorStop(1,"#f4c04e");x.fillStyle=g;x.fill()}
+  const cols=28,gap=34,sx=(W-cols*gap)/2+gap/2;
+  for(let n=1;n<=365;n++){
+    const i=n-1,cx=sx+(i%cols)*gap,cy=720+Math.floor(i/cols)*gap;
+    x.beginPath();x.arc(cx,cy,11,0,Math.PI*2);
+    x.fillStyle=(S.flips[n]&&S.added[n])?"#f4c04e":"rgba(255,246,223,.16)";x.fill();
+  }
+  if(S.dream&&S.dream.name){
+    let line="🌟 "+S.dream.name;
+    if(S.dream.price>0)line+=" • "+Math.min(100,Math.round(sum/S.dream.price*100))+"%";
+    if(line.length>34)line=line.slice(0,33)+"…";
+    x.fillStyle="#fff6df";x.font="600 44px "+FONT;x.fillText(line,W/2,1240);
+  }
+  x.fillStyle="rgba(255,246,223,.7)";x.font="600 32px "+FONT;x.fillText(t("title").replace("\n"," "),W/2,1305);
+  return c;
+}
+$("exImg").onclick=async()=>{
+  const c=cardCanvas();
+  const blob=await new Promise(r=>c.toBlob(r,"image/png"));
+  if(!blob){say(t("a_fail"));return}
+  if(!(FS&&SH)&&!(navigator.canShare)){showImage(c.toDataURL("image/png"));return}
+  await deliver(blob,"saving365-progress.png","image/png",t("title").replace("\n"," "),t("sh_txt",{n:rs(totalSaved())}));
+};
+// ---- PDF (pages are drawn on canvas so every language and the ₹ sign work) ----
+function pdfCanvases(){
+  const W=1240,H=1754,keys=addedDays().sort((a,b)=>a-b),sum=totalSaved(),per=36,pages=Math.max(1,Math.ceil(keys.length/per)),out=[];
+  for(let p=0;p<pages;p++){
+    const c=document.createElement("canvas");c.width=W;c.height=H;const x=c.getContext("2d");
+    x.fillStyle="#ffffff";x.fillRect(0,0,W,H);x.textBaseline="alphabetic";x.textAlign="left";
+    x.fillStyle="#0a3a2c";x.font="bold 54px "+FONT;x.fillText(t("title").replace("\n"," "),90,130);
+    x.fillStyle="#444444";x.font="34px "+FONT;
+    x.fillText(t("tot")+": "+rs(sum)+"   •   "+keys.length+" / 365 "+t("sc_days"),90,190);
+    if(S.dream&&S.dream.name)x.fillText("🌟 "+S.dream.name,90,238);
+    x.fillStyle="#f4c04e";x.fillRect(90,270,W-180,56);
+    x.fillStyle="#3a2a00";x.font="bold 32px "+FONT;x.fillText(t("day"),110,308);x.fillText(t("dateh"),330,308);x.textAlign="right";x.fillText("₹",W-110,308);
+    const rows=keys.slice(p*per,(p+1)*per);
+    rows.forEach((n,i)=>{
+      const y=326+i*38;
+      if(i%2===0){x.fillStyle="#fff6df";x.fillRect(90,y,W-180,38)}
+      x.fillStyle="#222222";x.font="31px "+FONT;x.textAlign="left";
+      x.fillText(t("day")+" "+n,110,y+28);x.fillText(fmt(dateOf(n)),330,y+28);
+      x.textAlign="right";x.fillText(rs(S.flips[n]),W-110,y+28);
+    });
+    x.textAlign="center";x.fillStyle="#888888";x.font="28px "+FONT;x.fillText((p+1)+" / "+pages,W/2,1700);
+    out.push(c);
+  }
+  return out;
+}
+function buildPdf(pgs){
+  const enc=new TextEncoder(),chunks=[],offs=[];let len=0;
+  const put=b=>{if(typeof b==="string")b=enc.encode(b);chunks.push(b);len+=b.length};
+  const n=pgs.length,total=2+n*3;
+  put("%PDF-1.4\n");
+  offs[1]=len;put("1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n");
+  offs[2]=len;put("2 0 obj\n<< /Type /Pages /Kids ["+pgs.map((_,i)=>(3+i*3)+" 0 R").join(" ")+"] /Count "+n+" >>\nendobj\n");
+  pgs.forEach((p,i)=>{
+    const po=3+i*3,co=po+1,io=po+2,content="q 595 0 0 842 0 0 cm /Im0 Do Q";
+    offs[po]=len;put(po+" 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /XObject << /Im0 "+io+" 0 R >> >> /Contents "+co+" 0 R >>\nendobj\n");
+    offs[co]=len;put(co+" 0 obj\n<< /Length "+content.length+" >>\nstream\n"+content+"\nendstream\nendobj\n");
+    offs[io]=len;put(io+" 0 obj\n<< /Type /XObject /Subtype /Image /Width "+p.w+" /Height "+p.h+" /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length "+p.jpg.length+" >>\nstream\n");put(p.jpg);put("\nendstream\nendobj\n");
+  });
+  const xr=len;let x="xref\n0 "+(total+1)+"\n0000000000 65535 f \n";
+  for(let i=1;i<=total;i++)x+=String(offs[i]).padStart(10,"0")+" 00000 n \n";
+  put(x+"trailer\n<< /Size "+(total+1)+" /Root 1 0 R >>\nstartxref\n"+xr+"\n%%EOF\n");
+  const out=new Uint8Array(len);let o=0;chunks.forEach(c=>{out.set(c,o);o+=c.length});return out;
+}
+$("exPdf").onclick=async()=>{
+  try{
+    const pgs=pdfCanvases().map(c=>{const bin=atob(c.toDataURL("image/jpeg",.9).split(",")[1]),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return{jpg:a,w:c.width,h:c.height}});
+    await deliver(new Blob([buildPdf(pgs)],{type:"application/pdf"}),"saving365-report-"+stamp()+".pdf","application/pdf",t("ex_pdf"),"");
+  }catch(e){say(t("a_fail"))}
+};
+// ---- undo, calm mode ----
+$("undo").onclick=()=>doUndo(activeDay());
+$("hist").onclick=e=>{const b=e.target.closest(".ub");if(b)doUndo(+b.dataset.n)};
+$("calmCb").onchange=e=>{S.calm=e.target.checked;save();applySettings()};
+
+// ===== Year, advanced, app lock, back button =====
+const SYM={n:"★",h:"●",m:"◆",c:"✚",o:"▲"};
+function fname(en){const a=FN[S.lang];const i=HNAMES.indexOf(en);return (a&&i>=0&&a[i])||en}
+function freshState(y){return {v:2,year:y,flips:{},added:{},pauses:[],theme:S.theme,zoom:S.zoom,lang:S.lang,dream:S.dream,notif:S.notif,rtime:S.rtime,rtime2:S.rtime2,lastBackup:S.lastBackup,calm:S.calm,lock:S.lock,lf:0,lu:0}}
+function applyYear(){
+  $("fake").min=YEAR+"-01-01";$("fake").max=YEAR+"-12-31";
+  const ys=$("yearSel");
+  if(!ys.options.length){for(let y=2026;y<=2035;y++){const o=document.createElement("option");o.value=y;o.textContent=y;ys.appendChild(o)}}
+  ys.value=YEAR;buildHM();
+}
+$("yearSel").onchange=e=>{
+  const y=+e.target.value;if(y===YEAR)return;
+  ask(t("yr_c"),()=>{S=freshState(y);YEAR=y;save();$("fake").value="";stateChanged()},()=>{e.target.value=YEAR});
+};
+$("advbtn").onclick=()=>{const o=$("advbox").style.display==="none";$("advbox").style.display=o?"block":"none";$("advbtn").setAttribute("aria-expanded",String(o));$("advbtn").querySelector(".arrow").classList.toggle("up",o)};
+$("tbanner").onclick=()=>$("realdt").click();
+// ---- add-reminder (flipped but not added) ----
+function rtime2Parts(){const p=(S.rtime2||"21:00").split(":");return[+p[0]||0,+p[1]||0]}
+$("rtime2").onchange=e=>{if(!e.target.value)return;S.rtime2=e.target.value;save();scheduleAll().then(refreshSetup)};
+let lastNotified2="";
+function checkNotif2(){
+  if(LN||!remindOn())return;
+  const d=new Date(),key=d.toDateString(),q=rtime2Parts(),x=dayNum(d);
+  if((d.getHours()>q[0]||(d.getHours()===q[0]&&d.getMinutes()>=q[1]))&&lastNotified2!==key&&x>=1&&x<=365&&S.flips[x]&&!S.added[x]){lastNotified2=key;try{new Notification(t("n2_title"),{body:t("n2_body")})}catch(e){}}
+}
+function cancelAdd(n){if(LN)LN.cancel({notifications:[{id:1000+n}]}).catch(()=>{})}
+// ---- app lock ----
+const lockEl=()=>$("lockscr");
+const lockVisible=()=>lockEl().style.display!=="none";
+let lockMode="unlock",lockBuf="",lockTmp="",lockCb=null,bioOk=false,waitTimer=null;
+async function sha(s){
+  try{if(window.crypto&&crypto.subtle){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("")}}catch(e){}
+  let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return "f"+(h>>>0).toString(16);
+}
+function randHex(){
+  try{if(window.crypto&&crypto.getRandomValues)return Array.from(crypto.getRandomValues(new Uint8Array(8))).map(x=>x.toString(16).padStart(2,"0")).join("")}catch(e){}
+  return Math.random().toString(16).slice(2)+Date.now().toString(16);
+}
+function hideLock(){lockEl().style.display="none";lockBuf="";lockTmp="";clearInterval(waitTimer)}
+function drawDots(){Array.from($("ldots").children).forEach((d,i)=>d.classList.toggle("on",i<lockBuf.length))}
+function lmsg(m){$("lmsg").textContent=m||""}
+function lshake(){const d=$("ldots");d.classList.remove("shake");void d.offsetWidth;d.classList.add("shake")}
+const waitSec=()=>Math.max(0,Math.ceil(((S.lu||0)-Date.now())/1000));
+function checkWait(){
+  clearInterval(waitTimer);
+  if(waitSec()<=0)return;
+  const tick=()=>{const w=waitSec();if(w<=0){clearInterval(waitTimer);lmsg("");return}lmsg(t("lk_wait",{n:w}))};
+  tick();waitTimer=setInterval(tick,1000);
+}
+function showLock(mode,cb){
+  lockMode=mode;lockCb=cb||null;lockBuf="";lockTmp="";
+  const titles={unlock:"lk_enter",cur:"lk_cur",set1:"lk_new",new1:"lk_new",set2:"lk_conf",new2:"lk_conf"};
+  $("ltitle").textContent=t(titles[mode]);lmsg("");drawDots();
+  $("lcancel").textContent=t("cancel");$("lcancel").style.display=mode==="unlock"?"none":"";
+  $("lforgot").textContent=t("lk_forgot");$("lforgot").style.display=mode==="unlock"?"":"none";
+  const bio=mode==="unlock"&&S.lock&&S.lock.bio&&BIO;
+  $("lbio").style.visibility=bio?"visible":"hidden";$("lbio").setAttribute("aria-label",t("lk_bio"));
+  lockEl().style.display="flex";
+  if(bio)setTimeout(bioUnlock,300);
+  checkWait();
+}
+async function lkey(d){
+  if(waitSec()>0||!lockVisible())return;
+  if(d==="b"){lockBuf=lockBuf.slice(0,-1);drawDots();return}
+  if(lockBuf.length>=4)return;
+  lockBuf+=d;drawDots();
+  if(lockBuf.length<4)return;
+  const pin=lockBuf;
+  await new Promise(r=>setTimeout(r,120));
+  await lockSubmit(pin);
+}
+async function lockSubmit(pin){
+  if(lockMode==="unlock"||lockMode==="cur"){
+    const ok=!!S.lock&&(await sha(S.lock.s+pin))===S.lock.h;
+    if(ok){
+      S.lf=0;S.lu=0;save();const cb=lockCb;hideLock();if(lockMode!=="unlock"&&cb)cb();
+    }else{
+      S.lf=(S.lf||0)+1;
+      if(S.lf%5===0)S.lu=Date.now()+30000*Math.pow(2,Math.min(4,S.lf/5-1));
+      save();lockBuf="";drawDots();lshake();lmsg(t("lk_wrong"));checkWait();
+    }
+    return;
+  }
+  if(lockMode==="set1"||lockMode==="new1"){
+    lockTmp=pin;lockBuf="";lockMode=lockMode==="set1"?"set2":"new2";
+    $("ltitle").textContent=t("lk_conf");lmsg("");drawDots();return;
+  }
+  if(pin!==lockTmp){
+    lockBuf="";lockTmp="";lockMode=lockMode==="set2"?"set1":"new1";
+    $("ltitle").textContent=t("lk_new");drawDots();lshake();lmsg(t("lk_mis"));return;
+  }
+  const salt=randHex();
+  S.lock={s:salt,h:await sha(salt+pin),bio:!!(S.lock&&S.lock.bio)};
+  S.lf=0;S.lu=0;save();hideLock();renderLockSettings();say(t("lk_done"));
+}
+async function bioAvailable(){if(!BIO)return false;try{const r=await BIO.checkBiometry();return !!r.isAvailable}catch(e){return false}}
+async function bioUnlock(){
+  if(!(BIO&&S.lock&&S.lock.bio&&lockVisible()&&lockMode==="unlock"))return;
+  try{await BIO.internalAuthenticate({reason:t("lk_reason"),cancelTitle:t("cancel"),allowDeviceCredential:false,androidTitle:"365 Saving"});S.lf=0;S.lu=0;save();hideLock()}catch(e){}
+}
+function renderLockSettings(){
+  $("lkstat").textContent=S.lock?t("lk_on"):t("lk_offs");
+  $("lkTog").textContent=S.lock?t("lk_dis"):t("lk_en");
+  $("lkChg").style.display=S.lock?"":"none";
+  $("lkBio").style.display=(S.lock&&bioOk)?"":"none";
+  $("lkBio").textContent=(S.lock&&S.lock.bio?"✅ ":"")+t("lk_bio");
+}
+$("lkTog").onclick=()=>{
+  if(S.lock)showLock("cur",()=>{S.lock=null;S.lf=0;S.lu=0;save();renderLockSettings();say(t("lk_offd"))});
+  else showLock("set1");
+};
+$("lkChg").onclick=()=>showLock("cur",()=>showLock("new1"));
+$("lkBio").onclick=async()=>{
+  if(!S.lock||!BIO)return;
+  if(S.lock.bio){S.lock.bio=false;save();renderLockSettings();return}
+  try{await BIO.internalAuthenticate({reason:t("lk_reason"),cancelTitle:t("cancel"),allowDeviceCredential:false,androidTitle:"365 Saving"});S.lock.bio=true;save();renderLockSettings()}catch(e){}
+};
+$("lcancel").onclick=()=>hideLock();
+$("lforgot").onclick=()=>ask(t("lk_fc"),()=>{
+  try{localStorage.removeItem(KEY)}catch(e){}
+  S={v:2,flips:{},added:{},pauses:[],lang:S.lang,theme:S.theme,zoom:S.zoom};YEAR=2027;save();hideLock();stateChanged();
+});
+
+// ---- local profile (kept separate from savings state to protect existing records) ----
+const PROFILE_KEY="saving365_profile_v1";
+let userProfile=null,profilePhotoData="",profileEditing=false;
+try{userProfile=JSON.parse(localStorage.getItem(PROFILE_KEY)||"null")}catch(e){userProfile=null}
+function profileAge(dob){if(!dob)return "";const d=new Date(dob+"T00:00:00");if(Number.isNaN(d.getTime()))return "";const n=new Date();let a=n.getFullYear()-d.getFullYear();if(n.getMonth()<d.getMonth()||(n.getMonth()===d.getMonth()&&n.getDate()<d.getDate()))a--;return a>=0&&a<=120?String(a):""}
+function renderProfile(){const p=userProfile;if(!p)return;$("profilePanelName").textContent=p.nickname||p.fullName||"Saving365 User";$("profilePanelMeta").textContent=(p.profession||"")+(p.age?" · "+p.age+" years":"");$("profilePanelDetails").textContent=[p.fullName,p.phone,p.gender||"",p.dob?"DOB: "+p.dob:""].filter(Boolean).join(" · ");if(p.photo){$("profilePanelPhoto").src=p.photo;$("profilePreview").src=p.photo}else{$("profilePanelPhoto").src=""}}
+function openProfile(edit){profileEditing=!!edit;const p=userProfile||{};$("profileTitle").textContent=edit?"Edit your profile":"Create your Saving365 profile";$("profileIntro").textContent=edit?"Update your personal details anytime.":"Complete your profile to continue. Your existing savings records will remain safe.";$("pfFull").value=p.fullName||"";$("pfNick").value=p.nickname||"";$("pfPhone").value=p.phone||"";$("pfDob").value=p.dob||"";$("pfGender").value=p.gender||"";$("pfProfession").value=p.profession||"";profilePhotoData=p.photo||"";$("profilePreview").src=profilePhotoData||"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='100%25' height='100%25' fill='%23245b46'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-size='38' fill='%23f4c04e'%3E%E2%97%8F%3C/text%3E%3C/svg%3E";$("pfPhoto").value="";$("profileError").textContent="";$("profileCancel").style.display=edit?"":"none";$("profileSave").textContent=edit?"Save Changes":"Save Profile & Continue";$("profileGate").style.display="flex"}
+$("pfPhoto").addEventListener("change",e=>{const f=e.target.files&&e.target.files[0];if(!f)return;if(!f.type.startsWith("image/")){ $("profileError").textContent="Please choose an image file.";return}if(f.size>3*1024*1024){$("profileError").textContent="Photo must be 3 MB or smaller.";e.target.value="";return}const r=new FileReader();r.onload=()=>{profilePhotoData=String(r.result||"");$("profilePreview").src=profilePhotoData};r.readAsDataURL(f)});
+$("profileForm").addEventListener("submit",e=>{e.preventDefault();const fullName=$("pfFull").value.trim(),nickname=$("pfNick").value.trim(),phone=$("pfPhone").value.trim(),dob=$("pfDob").value,profession=$("pfProfession").value,age=profileAge(dob);const digits=phone.replace(/\D/g,"");if(!fullName||!nickname||!phone||digits.length<10||digits.length>15||!age||+age<1||+age>120||!profession){$("profileError").textContent="Please enter valid details in all required fields.";return}userProfile={fullName,nickname,phone,dob,age,gender:$("pfGender").value,profession,photo:profilePhotoData,updatedAt:new Date().toISOString()};try{localStorage.setItem(PROFILE_KEY,JSON.stringify(userProfile))}catch(err){$("profileError").textContent="Could not save profile. Try a smaller photo.";return}$("profileGate").style.display="none";renderProfile()});
+$("profileCancel").onclick=()=>{$("profileGate").style.display="none"};$("editProfile").onclick=()=>openProfile(true);
+
+function buildKeypad(){
+  const kp=$("lpad");kp.innerHTML="";
+  ["1","2","3","4","5","6","7","8","9","bio","0","b"].forEach(k=>{
+    const b=document.createElement("button");b.type="button";
+    if(k==="bio"){b.id="lbio";b.textContent="👆";b.onclick=bioUnlock}
+    else if(k==="b"){b.textContent="⌫";b.setAttribute("aria-label","⌫");b.onclick=()=>lkey("b")}
+    else{b.textContent=k;b.onclick=()=>lkey(k)}
+    kp.appendChild(b);
+  });
+}
+document.addEventListener("keydown",e=>{
+  if(lockVisible()){if(/^\d$/.test(e.key))lkey(e.key);else if(e.key==="Backspace")lkey("b");return}
+  if(e.key==="Escape")handleBack();
+});
+let hiddenAt=0;
+function onHide(){if(!hiddenAt)hiddenAt=Date.now()}
+function onShow(){const h=hiddenAt;hiddenAt=0;if(S.lock&&h&&Date.now()-h>15000&&!lockVisible())showLock("unlock")}
+document.addEventListener("visibilitychange",()=>{document.hidden?onHide():onShow()});
+if(AP)AP.addListener("appStateChange",s=>{s.isActive?onShow():onHide()});
+// ---- Android back button ----
+function closeModal(){$("modal").classList.remove("on")}
+function minimizeApp(){if(AP&&AP.minimizeApp)AP.minimizeApp().catch(()=>{});else if(AP&&AP.exitApp)AP.exitApp()}
+function handleBack(){
+  if(lockVisible()){if(lockMode!=="unlock"){hideLock();return}minimizeApp();return}
+  if($("modal").classList.contains("on")){closeModal();return}
+  if(dreamEdit){dreamEdit=false;renderDream();return}
+  if(sel){sel=null;render();return}
+  const tab=document.querySelector(".tab.on").id.slice(4);
+  if(tab!=="home"){showTab("home");return}
+  minimizeApp();
+}
+if(AP)AP.addListener("backButton",handleBack);
+
+function stagger(sec){sec.querySelectorAll(".hero,.stats,.bar,.panel,.foot").forEach((e,i)=>{e.style.animationDelay=(i*70)+"ms"})}
+function showTab(n){
+  document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x.id==="tab-"+n));
+  document.querySelectorAll("#tabbar button").forEach(b=>{b.classList.toggle("on",b.dataset.tab===n);b.setAttribute("aria-selected",b.dataset.tab===n?"true":"false")});
+  stagger($("tab-"+n));window.scrollTo({top:0});if(n==="set")refreshSetup()
+}
+$("tabbar").onclick=e=>{const b=e.target.closest("button");if(b)showTab(b.dataset.tab)};
+stagger($("tab-home"));
+buildKeypad();if(S.lock)showLock("unlock");else hideLock();renderProfile();if(!userProfile)openProfile(false);
+applyYear();bioAvailable().then(v=>{bioOk=v;renderLockSettings()});
+applySettings();applyLang();render();refreshSetup();
+if(LN){scheduleAll().then(()=>{render();refreshSetup()})}
+if(PR&&!localStorage.getItem(KEY)){PR.get({key:KEY}).then(r=>{if(r&&r.value){const o=cleanState(JSON.parse(r.value));if(o&&Object.keys(o.flips).length){S=o;stateChanged();if(S.lock)showLock("unlock")}}}).catch(()=>{})}
+
+</script>
+</body>
+</html>

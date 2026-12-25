@@ -1,0 +1,12 @@
+{
+  "appId": "com.bapu.saving365",
+  "appName": "365 Saving",
+  "webDir": "www",
+  "backgroundColor": "#062a20",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_saving",
+      "iconColor": "#D99A1F"
+    }
+  }
+}
