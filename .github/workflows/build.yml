@@ -2,14 +2,9 @@
 name: Saving365 APK Build
 
 on:
-  workflow_dispatch:
   push:
-    branches:
-      - main
-      - master
-
-permissions:
-  contents: read
+    branches: [main, master]
+  workflow_dispatch:
 
 jobs:
   build:
@@ -24,26 +19,32 @@ jobs:
         with:
           node-version: 20
 
-      - name: Install dependencies
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Install packages
         run: npm install
 
-      - name: Build APK
+      - name: Add Android platform
+        run: npx cap add android
+
+      - name: Patch Android project
+        run: python3 scripts/patch_android.py
+
+      - name: Sync web files
+        run: npx cap sync android
+
+      - name: Build debug APK
+        working-directory: android
         run: |
-          if [ -f "package.json" ]; then
-            npm run build --if-present
-          fi
-          if [ -f "android/gradlew" ]; then
-            cd android
-            chmod +x gradlew
-            ./gradlew assembleDebug
-          else
-            echo "Android Gradle project not found"
-            exit 1
-          fi
+          chmod +x gradlew
+          ./gradlew assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Saving365-APK
-          path: android/app/build/outputs/apk/debug/*.apk
-          if-no-files-found: error
+          path: android/app/build/outputs/apk/debug/app-debug.apk
